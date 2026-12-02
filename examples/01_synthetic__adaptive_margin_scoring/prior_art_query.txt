@@ -1,0 +1,4 @@
+# SYNTHETIC EXAMPLE — NOT A REAL SUBMISSION
+query: Platt scaling temperature scaling probability calibration
+keywords: probability calibration, Platt scaling, temperature scaling, logistic recalibration, expected calibration error, monotone score transform
+equation: AMS(p; k) = p^k / (p^k + (1 - p)^k) equivalent to log-odds temperature scaling

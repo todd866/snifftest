@@ -1,0 +1,85 @@
+"""Metadata-only open-access literature harvesting and prior-art discovery."""
+
+from __future__ import annotations
+
+from .corpus import (
+    append_jsonl,
+    deduplicate_records,
+    format_harvest_markdown,
+    harvest_queries,
+    read_jsonl,
+    write_jsonl,
+)
+from .http import (
+    DEFAULT_RATE_LIMITS,
+    PROJECT_URL_PLACEHOLDER,
+    DiskCache,
+    FixtureMissError,
+    FixtureStore,
+    HttpClientError,
+    HttpResponse,
+    HttpStatusError,
+    PoliteHttpClient,
+    build_user_agent,
+    canonicalize_url,
+    classify_api,
+    default_cache_root,
+    resolve_contact,
+)
+from .models import HarvestRecord
+from .prior_art import (
+    PriorArtQuery,
+    format_prior_art_markdown,
+    parse_query_file,
+    parse_query_text,
+    rank_prior_art,
+    run_prior_art,
+)
+from .sources import (
+    AVAILABLE_SOURCES,
+    DEFAULT_SOURCES,
+    ArxivSource,
+    BiorxivSource,
+    DiscoverySource,
+    OpenAlexSource,
+    SemanticScholarSource,
+    build_sources,
+)
+
+__all__ = [
+    "AVAILABLE_SOURCES",
+    "ArxivSource",
+    "BiorxivSource",
+    "DEFAULT_RATE_LIMITS",
+    "DEFAULT_SOURCES",
+    "DiscoverySource",
+    "DiskCache",
+    "FixtureMissError",
+    "FixtureStore",
+    "HarvestRecord",
+    "HttpClientError",
+    "HttpResponse",
+    "HttpStatusError",
+    "OpenAlexSource",
+    "PROJECT_URL_PLACEHOLDER",
+    "PoliteHttpClient",
+    "PriorArtQuery",
+    "SemanticScholarSource",
+    "append_jsonl",
+    "build_sources",
+    "build_user_agent",
+    "canonicalize_url",
+    "classify_api",
+    "deduplicate_records",
+    "default_cache_root",
+    "format_harvest_markdown",
+    "format_prior_art_markdown",
+    "harvest_queries",
+    "parse_query_file",
+    "parse_query_text",
+    "rank_prior_art",
+    "read_jsonl",
+    "resolve_contact",
+    "run_prior_art",
+    "write_jsonl",
+]

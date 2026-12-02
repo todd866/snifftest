@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "triage_verdict": "known_subsumed",
+  "ams_k2_at_0_25": 0.1,
+  "ams_k2_at_0_75": 0.9,
+  "ece_counterexample": {
+    "raw_ece": 0.0,
+    "ams_k2_ece": 0.15,
+    "delta": 0.15
+  },
+  "table1_recomputation": {
+    "abstract_n": 210,
+    "table_n": 200,
+    "precision_actual": 0.8,
+    "precision_reported": 0.85,
+    "sensitivity_actual": 0.685714,
+    "sensitivity_reported": 0.72
+  }
+}

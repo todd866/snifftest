@@ -1,0 +1,75 @@
+"""Deterministic reference extraction, resolution, retraction checking, and scoring."""
+
+from __future__ import annotations
+
+from .extract import (
+    ExtractedReference,
+    extract_bibtex_references,
+    extract_entries,
+    extract_references,
+    extract_text_from_pdf,
+    find_arxiv,
+    find_doi,
+)
+from .resolve import (
+    WorkMetadata,
+    arxiv_lookup_id,
+    crossref_bibliographic_search,
+    crossref_lookup_doi,
+    doi_resolves,
+    openalex_bibliographic_search,
+    openalex_lookup_doi,
+)
+from .retraction import RetractionInfo, check_retraction, load_retraction_watch
+from .verify import (
+    ALL_VERDICTS,
+    HARD_ISSUE_VERDICTS,
+    VERDICT_DOI_DEAD,
+    VERDICT_MISMATCH,
+    VERDICT_NOT_FOUND,
+    VERDICT_RESOLVED,
+    VERDICT_RETRACTED,
+    FieldScores,
+    RefVerificationResult,
+    format_markdown_report,
+    score_and_compare,
+    verify_file,
+    verify_reference,
+    verify_references,
+    verify_text,
+)
+
+__all__ = [
+    "ALL_VERDICTS",
+    "ExtractedReference",
+    "FieldScores",
+    "HARD_ISSUE_VERDICTS",
+    "RefVerificationResult",
+    "RetractionInfo",
+    "VERDICT_DOI_DEAD",
+    "VERDICT_MISMATCH",
+    "VERDICT_NOT_FOUND",
+    "VERDICT_RESOLVED",
+    "VERDICT_RETRACTED",
+    "WorkMetadata",
+    "arxiv_lookup_id",
+    "check_retraction",
+    "crossref_bibliographic_search",
+    "crossref_lookup_doi",
+    "doi_resolves",
+    "extract_bibtex_references",
+    "extract_entries",
+    "extract_references",
+    "extract_text_from_pdf",
+    "find_arxiv",
+    "find_doi",
+    "format_markdown_report",
+    "load_retraction_watch",
+    "openalex_bibliographic_search",
+    "openalex_lookup_doi",
+    "score_and_compare",
+    "verify_file",
+    "verify_reference",
+    "verify_references",
+    "verify_text",
+]

@@ -1,0 +1,5 @@
+name = "parallel_construction"
+defaultTargets = ["ParallelConstruction"]
+
+[[lean_lib]]
+name = "ParallelConstruction"

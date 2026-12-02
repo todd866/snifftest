@@ -1,0 +1,175 @@
+{
+  "schema": "snifftest-http-fixtures/1",
+  "note": "Hand-written to the documented arXiv Atom API, Crossref Works JSON, and OpenAlex Works JSON schemas for synthetic offline test cases where live endpoints returned 403/429 or synthetic negative DOIs are tested.",
+  "fixtures": {
+    "GET https://export.arxiv.org/api/query?id_list=1706.03762": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/atom+xml; charset=UTF-8"
+      },
+      "provenance": "hand-written-schema",
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><feed xmlns=\"http://www.w3.org/2005/Atom\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\"><entry><id>http://arxiv.org/abs/1706.03762v7</id><published>2017-06-12T17:57:34Z</published><title>Attention Is All You Need</title><summary>The dominant sequence transduction models are based on complex recurrent or convolutional neural networks. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms.</summary><author><name>Ashish Vaswani</name></author><author><name>Noam Shazeer</name></author><author><name>Niki Parmar</name></author><author><name>Jakob Uszkoreit</name></author><author><name>Llion Jones</name></author><author><name>Aidan N. Gomez</name></author><author><name>Lukasz Kaiser</name></author><author><name>Illia Polosukhin</name></author><link title=\"pdf\" href=\"https://arxiv.org/pdf/1706.03762v7\" rel=\"related\" type=\"application/pdf\"/></entry></feed>"
+    },
+    "GET https://export.arxiv.org/api/query?id_list=9999.99999": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/atom+xml; charset=UTF-8"
+      },
+      "provenance": "hand-written-schema",
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><feed xmlns=\"http://www.w3.org/2005/Atom\"></feed>"
+    },
+    "GET https://api.openalex.org/works/https://doi.org/10.48550/arXiv.9999.99999": {
+      "status": 404,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "error": "Not Found"
+      }
+    },
+    "GET https://api.crossref.org/works/10.9999%2Fsnifftest.openalex.only": {
+      "status": 404,
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "provenance": "hand-written-schema",
+      "body": "Resource not found."
+    },
+    "GET https://api.openalex.org/works/https://doi.org/10.9999/snifftest.openalex.only": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "id": "https://openalex.org/W999900001",
+        "doi": "https://doi.org/10.9999/snifftest.openalex.only",
+        "title": "Synthetic Sparse Covariance Estimation Under Bounded Noise",
+        "publication_year": 2022,
+        "type": "article",
+        "is_retracted": false,
+        "authorships": [
+          {"author": {"display_name": "Ada Lovelace"}},
+          {"author": {"display_name": "Alan Turing"}}
+        ],
+        "primary_location": {
+          "source": {"display_name": "Journal of Synthetic Methods"}
+        },
+        "biblio": {"volume": "14"},
+        "open_access": {
+          "is_oa": true,
+          "oa_url": "https://example.org/oa/synthetic-sparse-cov.pdf"
+        }
+      }
+    },
+    "GET https://api.crossref.org/works/10.9999%2Fsnifftest.resolves.nometadata": {
+      "status": 404,
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "provenance": "hand-written-schema",
+      "body": "Resource not found."
+    },
+    "GET https://api.openalex.org/works/https://doi.org/10.9999/snifftest.resolves.nometadata": {
+      "status": 404,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "error": "Not Found"
+      }
+    },
+    "HEAD https://doi.org/10.9999/snifftest.resolves.nometadata": {
+      "status": 200,
+      "headers": {
+        "content-type": "text/html"
+      },
+      "provenance": "hand-written-schema",
+      "body": ""
+    },
+    "GET https://api.crossref.org/works/10.9999%2Fsnifftest.concern.0001": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "status": "ok",
+        "message": {
+          "DOI": "10.9999/snifftest.concern.0001",
+          "type": "journal-article",
+          "title": ["Synthetic Expression of Concern Benchmark Study"],
+          "author": [{"family": "Gauss", "given": "Carl"}],
+          "issued": {"date-parts": [[2021]]},
+          "volume": "9",
+          "container-title": ["Synthetic Benchmark Letters"],
+          "update-to": [
+            {
+              "DOI": "10.9999/snifftest.eoc.notice",
+              "type": "expression_of_concern",
+              "label": "Expression of concern"
+            }
+          ]
+        }
+      }
+    },
+    "GET https://api.crossref.org/works/10.9999%2Fsnifftest.corrected.0001": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "status": "ok",
+        "message": {
+          "DOI": "10.9999/snifftest.corrected.0001",
+          "type": "journal-article",
+          "title": ["Synthetic Corrected Benchmark Study on Numerical Quadrature"],
+          "author": [{"family": "Euler", "given": "Leonhard"}],
+          "issued": {"date-parts": [[2020]]},
+          "volume": "12",
+          "container-title": ["Synthetic Computation Journal"],
+          "updated-by": [
+            {
+              "DOI": "10.9999/snifftest.erratum.notice",
+              "type": "corrigendum",
+              "label": "Corrigendum"
+            }
+          ]
+        }
+      }
+    },
+    "GET https://api.crossref.org/works/10.9999%2Fsnifftest.oa.retracted": {
+      "status": 404,
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "provenance": "hand-written-schema",
+      "body": "Resource not found."
+    },
+    "GET https://api.openalex.org/works/https://doi.org/10.9999/snifftest.oa.retracted": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "id": "https://openalex.org/W999900009",
+        "doi": "https://doi.org/10.9999/snifftest.oa.retracted",
+        "title": "Synthetic Retracted Study Flagged Only in OpenAlex",
+        "publication_year": 2019,
+        "type": "article",
+        "is_retracted": true,
+        "authorships": [
+          {"author": {"display_name": "Grace Hopper"}}
+        ],
+        "primary_location": {
+          "source": {"display_name": "Journal of Synthetic Tests"}
+        },
+        "biblio": {"volume": "5"}
+      }
+    }
+  }
+}

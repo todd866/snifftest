@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python-offline:
+    name: Offline Python suite (${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install SniffTest (dev)
+        run: python -m pip install --upgrade pip && pip install -e ".[dev]"
+
+      - name: Run 100% offline pytest suite
+        run: pytest -q
+
+  lean-rust-example:
+    name: Lean 4.36 + Rust parallel construction verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install SniffTest
+        run: python -m pip install --upgrade pip && pip install -e .
+
+      - name: Cache elan (Lean 4)
+        uses: actions/cache@v4
+        with:
+          path: ~/.elan
+          key: elan-v4.36.0-${{ runner.os }}
+
+      - name: Install elan and Lean 4.36.0
+        run: |
+          if [ ! -x "$HOME/.elan/bin/elan" ]; then
+            curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          fi
+          "$HOME/.elan/bin/elan" toolchain install leanprover/lean4:v4.36.0
+          "$HOME/.elan/bin/lean" --version
+
+      - name: Install stable Rust toolchain
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          cargo --version
+
+      - name: Verify synthetic example Lean 4 + Rust parallel construction
+        run: snifftest pc verify examples/01_synthetic__adaptive_margin_scoring

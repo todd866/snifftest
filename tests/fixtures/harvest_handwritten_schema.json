@@ -1,0 +1,110 @@
+{
+  "schema": "snifftest-http-fixtures/1",
+  "note": "Hand-written to the documented arXiv Atom API, Semantic Scholar Graph v1, and bioRxiv details API schemas for deterministic offline tests.",
+  "fixtures": {
+    "GET https://export.arxiv.org/api/query?max_results=5&search_query=all%3Afalse+discovery+rate+multiple+testing&sortBy=relevance&sortOrder=descending&start=0": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/atom+xml; charset=UTF-8"
+      },
+      "provenance": "hand-written-schema",
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><feed xmlns=\"http://www.w3.org/2005/Atom\" xmlns:arxiv=\"http://arxiv.org/schemas/atom\"><entry><id>http://arxiv.org/abs/2101.00001v1</id><published>2021-01-05T12:00:00Z</published><title>Adaptive Benjamini-Hochberg Multiple Testing Under Dependency</title><summary>We analyze false discovery rate control via adaptive p-value threshold procedures under block dependency and prove equivalence to weighted step-up rules.</summary><author><name>Ada Lovelace</name></author><author><name>Emmy Noether</name></author><link title=\"pdf\" href=\"https://arxiv.org/pdf/2101.00001.pdf\" rel=\"related\" type=\"application/pdf\"/></entry></feed>"
+    },
+    "GET https://api.semanticscholar.org/graph/v1/paper/search?fields=paperId%2Ctitle%2Cauthors%2Cabstract%2Cyear%2CpublicationDate%2Cvenue%2CcitationCount%2CopenAccessPdf%2CexternalIds%2Curl&limit=5&query=false+discovery+rate+multiple+testing": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "total": 2,
+        "data": [
+          {
+            "paperId": "s2-bh-1995",
+            "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+            "authors": [{"name": "Yoav Benjamini"}, {"name": "Yosef Hochberg"}],
+            "abstract": "The common approach to the multiplicity problem calls for controlling the familywise error rate. We introduce the false discovery rate (FDR) step-up p-value procedure for multiple testing.",
+            "year": 1995,
+            "publicationDate": "1995-01-01",
+            "venue": "Journal of the Royal Statistical Society Series B",
+            "citationCount": 95000,
+            "openAccessPdf": {"url": "https://example.org/oa/bh1995.pdf"},
+            "externalIds": {"DOI": "10.1111/j.2517-6161.1995.tb02031.x"},
+            "url": "https://www.semanticscholar.org/paper/s2-bh-1995"
+          },
+          {
+            "paperId": "s2-storey-2002",
+            "title": "A Direct Approach to False Discovery Rates",
+            "authors": [{"name": "John D. Storey"}],
+            "abstract": "Proposes positive false discovery rate (pFDR) estimation and q-value multiple testing thresholding with fixed rejection regions.",
+            "year": 2002,
+            "publicationDate": "2002-08-01",
+            "venue": "Journal of the Royal Statistical Society Series B",
+            "citationCount": 12000,
+            "openAccessPdf": {"url": "https://example.org/oa/storey2002.pdf"},
+            "externalIds": {"DOI": "10.1111/1467-9868.00346"},
+            "url": "https://www.semanticscholar.org/paper/s2-storey-2002"
+          }
+        ]
+      }
+    },
+    "GET https://export.arxiv.org/api/query?max_results=5&search_query=all%3Aridge+regression+L2+regularization&sortBy=relevance&sortOrder=descending&start=0": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/atom+xml; charset=UTF-8"
+      },
+      "provenance": "hand-written-schema",
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><feed xmlns=\"http://www.w3.org/2005/Atom\"><entry><id>http://arxiv.org/abs/2004.00042v2</id><published>2020-04-02T09:00:00Z</published><title>Closed-Form Equivalence Between Weighted Margin Loss and L2 Ridge Regression</title><summary>Demonstrates that adaptive margin scaling collapses to Tikhonov L2 regularization ridge regression with a rescaled penalty parameter lambda.</summary><author><name>Alan Turing</name></author><link title=\"pdf\" href=\"https://arxiv.org/pdf/2004.00042.pdf\" rel=\"related\" type=\"application/pdf\"/></entry></feed>"
+    },
+    "GET https://api.semanticscholar.org/graph/v1/paper/search?fields=paperId%2Ctitle%2Cauthors%2Cabstract%2Cyear%2CpublicationDate%2Cvenue%2CcitationCount%2CopenAccessPdf%2CexternalIds%2Curl&limit=5&query=ridge+regression+L2+regularization": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "total": 1,
+        "data": [
+          {
+            "paperId": "s2-hoerl-1970",
+            "title": "Ridge Regression: Biased Estimation for Nonorthogonal Problems",
+            "authors": [{"name": "Arthur E. Hoerl"}, {"name": "Robert W. Kennard"}],
+            "abstract": "Introduces ridge regression using an L2 Tikhonov penalty lambda on regression coefficients to stabilize ill-conditioned least squares estimation.",
+            "year": 1970,
+            "publicationDate": "1970-02-01",
+            "venue": "Technometrics",
+            "citationCount": 26000,
+            "openAccessPdf": null,
+            "externalIds": {"DOI": "10.1080/00401706.1970.10488634"},
+            "url": "https://www.semanticscholar.org/paper/s2-hoerl-1970"
+          }
+        ]
+      }
+    },
+    "GET https://api.biorxiv.org/details/biorxiv/2026-01-01/2026-01-31/0": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "collection": [
+          {
+            "doi": "10.1101/2026.01.10.999999",
+            "title": "False Discovery Rate Calibration in High-Throughput Genomics",
+            "authors": "Lovelace, A.; Hopper, G.",
+            "date": "2026-01-12",
+            "abstract": "Evaluates empirical false discovery rate calibration across multiple testing benchmarks."
+          },
+          {
+            "doi": "10.1101/2026.01.11.888888",
+            "title": "Unrelated Plant Morphology Survey",
+            "authors": "Mendel, G.",
+            "date": "2026-01-14",
+            "abstract": "Leaf geometry measurements in greenhouse specimens."
+          }
+        ]
+      }
+    }
+  }
+}

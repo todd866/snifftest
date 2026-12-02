@@ -1,0 +1,97 @@
+{
+  "schema": "snifftest-http-fixtures/1",
+  "note": "SYNTHETIC EXAMPLE — Hand-written to the documented Crossref Works JSON, OpenAlex Works JSON, and doi.org HEAD schemas for 100% offline deterministic verification. Positive references use real published calibration papers; reference [4] uses synthetic non-resolving DOI 10.9999/synth.2025.00404.",
+  "fixtures": {
+    "GET https://api.crossref.org/works/10.1145%2F1102351.1102430": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "status": "ok",
+        "message": {
+          "DOI": "10.1145/1102351.1102430",
+          "type": "proceedings-article",
+          "title": ["Predicting good probabilities with supervised learning"],
+          "author": [
+            {"family": "Niculescu-Mizil", "given": "Alexandru"},
+            {"family": "Caruana", "given": "Rich"}
+          ],
+          "issued": {"date-parts": [[2005]]},
+          "container-title": ["Proceedings of the 22nd International Conference on Machine Learning"]
+        }
+      }
+    },
+    "GET https://api.crossref.org/works/10.1214%2F17-EJS1338SI": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "status": "ok",
+        "message": {
+          "DOI": "10.1214/17-EJS1338SI",
+          "type": "journal-article",
+          "title": ["Beta calibration: a well-founded and easily implemented improvement on logistic calibration for binary classifiers"],
+          "author": [
+            {"family": "Kull", "given": "Meelis"},
+            {"family": "Silva Filho", "given": "Telmo M."},
+            {"family": "Flach", "given": "Peter"}
+          ],
+          "issued": {"date-parts": [[2017]]},
+          "volume": "11",
+          "container-title": ["Electronic Journal of Statistics"]
+        }
+      }
+    },
+    "GET https://api.crossref.org/works/10.1145%2F775047.775151": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "status": "ok",
+        "message": {
+          "DOI": "10.1145/775047.775151",
+          "type": "proceedings-article",
+          "title": ["Transforming classifier scores into accurate multiclass probability estimates"],
+          "author": [
+            {"family": "Zadrozny", "given": "Bianca"},
+            {"family": "Elkan", "given": "Charles"}
+          ],
+          "issued": {"date-parts": [[2002]]},
+          "container-title": ["Proceedings of the Eighth ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"]
+        }
+      }
+    },
+    "GET https://api.crossref.org/works/10.9999%2Fsynth.2025.00404": {
+      "status": 404,
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "provenance": "hand-written-schema",
+      "body": "Resource not found."
+    },
+    "GET https://api.openalex.org/works/https://doi.org/10.9999/synth.2025.00404": {
+      "status": 404,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "error": "Not Found"
+      }
+    },
+    "HEAD https://doi.org/10.9999/synth.2025.00404": {
+      "status": 404,
+      "headers": {
+        "content-type": "text/html"
+      },
+      "provenance": "hand-written-schema",
+      "body": ""
+    }
+  }
+}

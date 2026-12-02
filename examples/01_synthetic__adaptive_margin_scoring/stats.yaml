@@ -1,0 +1,18 @@
+# SYNTHETIC EXAMPLE — NOT A REAL SUBMISSION
+# Transcribed Table 1 numerical checks for Adaptive Margin Scaling example.
+
+variables:
+  - name: "Table 1 pilot symptom score (0-20)"
+    granularity: 1
+    lo: 0
+    hi: 20
+    groups:
+      - name: "Pilot subgroup"
+        n: 22
+        mean: "11.43"
+
+contingency_tables:
+  - name: "Table 1 confusion matrix vs Abstract N"
+    row_totals: [60, 140]
+    col_totals: [70, 130]
+    reported_total: 210

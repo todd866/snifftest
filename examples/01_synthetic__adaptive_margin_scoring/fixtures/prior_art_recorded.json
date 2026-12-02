@@ -1,0 +1,105 @@
+{
+  "schema": "snifftest-http-fixtures/1",
+  "note": "SYNTHETIC EXAMPLE — Hand-written to the documented OpenAlex Works JSON and arXiv Atom API schemas for 100% offline deterministic prior-art discovery.",
+  "fixtures": {
+    "GET https://api.openalex.org/works?per-page=20&search=Platt+scaling+temperature+scaling+probability+calibration": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "provenance": "hand-written-schema",
+      "body": {
+        "results": [
+          {
+            "id": "https://openalex.org/W2145295623",
+            "doi": "https://doi.org/10.7551/mitpress/1113.003.0008",
+            "title": "Probabilistic Outputs for Support Vector Machines and Comparisons to Regularized Likelihood Methods",
+            "publication_year": 1999,
+            "publication_date": "1999-03-26",
+            "cited_by_count": 6800,
+            "authorships": [
+              {"author": {"display_name": "John C. Platt"}}
+            ],
+            "primary_location": {
+              "source": {"display_name": "Advances in Large Margin Classifiers"}
+            },
+            "open_access": {
+              "is_oa": true,
+              "oa_url": "https://example.org/oa/platt-1999-calibration.pdf"
+            },
+            "abstract_inverted_index": {
+              "Platt": [0],
+              "scaling": [1],
+              "maps": [2],
+              "classifier": [3],
+              "scores": [4],
+              "via": [5],
+              "a": [6],
+              "parametric": [7],
+              "sigmoid": [8],
+              "logistic": [9],
+              "recalibration": [10],
+              "for": [11],
+              "probability": [12],
+              "calibration": [13],
+              "preserving": [14],
+              "monotone": [15],
+              "order": [16],
+              "in": [17],
+              "log-odds": [18],
+              "space": [19]
+            }
+          },
+          {
+            "id": "https://openalex.org/W2736601468",
+            "doi": "https://doi.org/10.1214/17-EJS1338SI",
+            "title": "Beta calibration: a well-founded and easily implemented improvement on logistic calibration for binary classifiers",
+            "publication_year": 2017,
+            "publication_date": "2017-10-01",
+            "cited_by_count": 480,
+            "authorships": [
+              {"author": {"display_name": "Meelis Kull"}},
+              {"author": {"display_name": "Telmo M. Silva Filho"}},
+              {"author": {"display_name": "Peter Flach"}}
+            ],
+            "primary_location": {
+              "source": {"display_name": "Electronic Journal of Statistics"}
+            },
+            "open_access": {
+              "is_oa": true,
+              "oa_url": "https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-11/issue-2/Beta-calibration/10.1214/17-EJS1338SI.full"
+            },
+            "abstract_inverted_index": {
+              "Probability": [0],
+              "calibration": [1],
+              "methods": [2],
+              "including": [3],
+              "Platt": [4],
+              "scaling": [5],
+              "and": [6],
+              "logistic": [7],
+              "recalibration": [8],
+              "apply": [9],
+              "monotone": [10],
+              "score": [11],
+              "transforms": [12],
+              "to": [13],
+              "reduce": [14],
+              "expected": [15],
+              "calibration": [16],
+              "error": [17]
+            }
+          }
+        ]
+      }
+    },
+    "GET https://export.arxiv.org/api/query?max_results=20&search_query=all%3APlatt+scaling+temperature+scaling+probability+calibration&sortBy=relevance&sortOrder=descending&start=0": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/atom+xml; charset=UTF-8"
+      },
+      "provenance": "hand-written-schema",
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><feed xmlns=\"http://www.w3.org/2005/Atom\"><entry><id>http://arxiv.org/abs/1706.04599v2</id><published>2017-06-14T18:00:00Z</published><title>On Calibration of Modern Neural Networks</title><summary>Evaluates expected calibration error and shows that temperature scaling, a single-parameter variant of Platt scaling in log-odds space, is an effective monotone probability calibration transform that preserves classifier accuracy and ranking.</summary><author><name>Chuan Guo</name></author><author><name>Geoff Pleiss</name></author><author><name>Yu Sun</name></author><author><name>Kilian Q. Weinberger</name></author><link title=\"pdf\" href=\"https://arxiv.org/pdf/1706.04599.pdf\" rel=\"related\" type=\"application/pdf\"/></entry></feed>"
+    }
+  }
+}

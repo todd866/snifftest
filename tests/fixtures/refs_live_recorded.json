@@ -1,0 +1,3673 @@
+{
+  "schema": "snifftest-http-fixtures/1",
+  "fixtures": {
+    "GET https://api.crossref.org/works/10.1002%2Fj.1538-7305.1948.tb01338.x": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "status": "ok",
+        "message-type": "work",
+        "message-version": "1.0.0",
+        "message": {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2026-12-02T00:35:52Z",
+            "timestamp": 1796171752456,
+            "version": "4.11.3"
+          },
+          "reference-count": 0,
+          "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "issue": "3",
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [],
+          "published-print": {
+            "date-parts": [
+              [
+                1948,
+                7
+              ]
+            ]
+          },
+          "DOI": "10.1002/j.1538-7305.1948.tb01338.x",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2013,
+                7,
+                29
+              ]
+            ],
+            "date-time": "2013-07-29T11:25:06Z",
+            "timestamp": 1375097106000
+          },
+          "page": "379-423",
+          "source": "Crossref",
+          "is-referenced-by-count": 57055,
+          "title": [
+            "A Mathematical Theory of Communication"
+          ],
+          "prefix": "10.1109",
+          "volume": "27",
+          "author": [
+            {
+              "given": "C. E.",
+              "family": "Shannon",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "263",
+          "published-online": {
+            "date-parts": [
+              [
+                2013,
+                7,
+                29
+              ]
+            ]
+          },
+          "container-title": [
+            "Bell System Technical Journal"
+          ],
+          "original-title": [],
+          "language": "en",
+          "deposited": {
+            "date-parts": [
+              [
+                2020,
+                10,
+                14
+              ]
+            ],
+            "date-time": "2020-10-14T10:25:04Z",
+            "timestamp": 1602671104000
+          },
+          "score": 1,
+          "resource": {
+            "primary": {
+              "URL": "https://ieeexplore.ieee.org/document/6773024"
+            }
+          },
+          "subtitle": [],
+          "short-title": [],
+          "issued": {
+            "date-parts": [
+              [
+                1948,
+                7
+              ]
+            ]
+          },
+          "references-count": 0,
+          "journal-issue": {
+            "issue": "3",
+            "published-print": {
+              "date-parts": [
+                [
+                  1948,
+                  7
+                ]
+              ]
+            }
+          },
+          "URL": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+          "relation": {},
+          "ISSN": [
+            "0005-8580"
+          ],
+          "issn-type": [
+            {
+              "value": "0005-8580",
+              "type": "print"
+            }
+          ],
+          "subject": [],
+          "published": {
+            "date-parts": [
+              [
+                1948,
+                7
+              ]
+            ]
+          }
+        }
+      },
+      "provenance": "live-recorded",
+      "recorded_at": "2026-12-02T09:40:12Z"
+    },
+    "GET https://api.crossref.org/works/10.1016%2FS0140-6736%2897%2911096-0": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "status": "ok",
+        "message-type": "work",
+        "message-version": "1.0.0",
+        "message": {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                29
+              ]
+            ],
+            "date-time": "2026-11-29T00:26:08Z",
+            "timestamp": 1795911968819,
+            "version": "4.11.3"
+          },
+          "reference-count": 26,
+          "publisher": "Elsevier BV",
+          "issue": "9103",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    1998,
+                    2,
+                    1
+                  ]
+                ],
+                "date-time": "1998-02-01T00:00:00Z",
+                "timestamp": 886291200000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "The Lancet"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                1998,
+                2
+              ]
+            ]
+          },
+          "DOI": "10.1016/s0140-6736(97)11096-0",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2002,
+                7,
+                25
+              ]
+            ],
+            "date-time": "2002-07-25T12:19:56Z",
+            "timestamp": 1027599596000
+          },
+          "page": "637-641",
+          "source": "Crossref",
+          "is-referenced-by-count": 2055,
+          "title": [
+            "RETRACTED: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children"
+          ],
+          "prefix": "10.1016",
+          "volume": "351",
+          "author": [
+            {
+              "given": "AJ",
+              "family": "Wakefield",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "SH",
+              "family": "Murch",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "A",
+              "family": "Anthony",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "J",
+              "family": "Linnell",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "DM",
+              "family": "Casson",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "M",
+              "family": "Malik",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "M",
+              "family": "Berelowitz",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "AP",
+              "family": "Dhillon",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "MA",
+              "family": "Thomson",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "P",
+              "family": "Harvey",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "A",
+              "family": "Valentine",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "SE",
+              "family": "Davies",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "JA",
+              "family": "Walker-Smith",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "78",
+          "reference": [
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib1",
+              "series-title": "Diagnostic and Statistical Manual of Mental Disorders (DSM-IV)",
+              "year": "1994"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib2",
+              "doi-asserted-by": "crossref",
+              "first-page": "311",
+              "DOI": "10.1016/0009-8981(82)90018-3",
+              "article-title": "A sensitive micromethod for the routine estimations of methylmalonic acid in body fluids and tissues using thin-layer chromatography.",
+              "volume": "118",
+              "author": "Bhatt",
+              "year": "1982",
+              "journal-title": "Clin Chem Acta"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib3",
+              "doi-asserted-by": "crossref",
+              "first-page": "724",
+              "DOI": "10.1136/gut.38.5.724",
+              "article-title": "Pathogenesis of aphthoid ulcers in Crohn's disease: correlative findings by magnifying colonoscopy, electromicroscopy, and immunohistochemistry.",
+              "volume": "38",
+              "author": "Fujimura",
+              "year": "1996",
+              "journal-title": "Gut"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib4",
+              "first-page": "146",
+              "article-title": "Die Psychopathologie des coeliakakranken kindes.",
+              "volume": "197",
+              "author": "Asperger",
+              "year": "1961",
+              "journal-title": "Ann Paediatr"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib5",
+              "doi-asserted-by": "crossref",
+              "first-page": "883",
+              "DOI": "10.1016/S0140-6736(72)92258-1",
+              "article-title": "Alpha-1 antitrypsin, autism and coeliac disease.",
+              "volume": "ii",
+              "author": "Walker-Smith",
+              "year": "1972",
+              "journal-title": "Lancet"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib6",
+              "doi-asserted-by": "crossref",
+              "first-page": "1076",
+              "DOI": "10.1111/j.1651-2227.1996.tb14220.x",
+              "article-title": "Abnormal intestinal permeability in children with autism.",
+              "volume": "85",
+              "author": "D'Eufemia",
+              "year": "1996",
+              "journal-title": "Acta Paediatrica"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib7",
+              "doi-asserted-by": "crossref",
+              "first-page": "174",
+              "DOI": "10.1016/0166-2236(79)90071-7",
+              "article-title": "A neurochemical theory of autism.",
+              "volume": "2",
+              "author": "Panksepp",
+              "year": "1979",
+              "journal-title": "Trends Neurosci"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib8",
+              "first-page": "627",
+              "article-title": "Biologically active peptide-containing fractions in schizophrenia and childhood autism.",
+              "volume": "28",
+              "author": "Reichelt",
+              "year": "1993",
+              "journal-title": "Adv Biochem Psychopharmacol"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib9",
+              "first-page": "328",
+              "article-title": "Role of neuropeptides in autism and their relationships with classical neurotransmitters.",
+              "volume": "3",
+              "author": "Shattock",
+              "year": "1991",
+              "journal-title": "Brain Dysfunction"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib10",
+              "unstructured": "Waring RH, Ngong JM. Sulphate metabolism in allergy induced autism: relevance to disease aetiology, conference proceedings, biological perspectives in autism, University of Durham, NAS 35–44."
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib11",
+              "doi-asserted-by": "crossref",
+              "first-page": "711",
+              "DOI": "10.1016/0140-6736(93)90485-Y",
+              "article-title": "Disruption of sulphated glycosaminoglycans in intestinal inflammation.",
+              "volume": "341",
+              "author": "Murch",
+              "year": "1993",
+              "journal-title": "Lancet"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib12",
+              "doi-asserted-by": "crossref",
+              "first-page": "72",
+              "DOI": "10.1159/000119295",
+              "article-title": "Elevated serotonin levels in autism: association with the major histocompatibility complex.",
+              "volume": "34",
+              "author": "Warren",
+              "year": "1996",
+              "journal-title": "Neuropsychobiology"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib13",
+              "first-page": "137",
+              "article-title": "Food allergy and infantile autism.",
+              "volume": "37",
+              "author": "Lucarelli",
+              "year": "1995",
+              "journal-title": "Panminerva Med"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib14",
+              "unstructured": "Rutter M, Taylor E, Hersor L. In: Child and adolescent psychiatry. 3rd edn. London: Blackwells Scientific Publications: 581–82."
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib15",
+              "series-title": "The Autistic Spectrum.",
+              "first-page": "68",
+              "author": "Wing",
+              "year": "1996"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib16",
+              "doi-asserted-by": "crossref",
+              "first-page": "13",
+              "DOI": "10.1007/BF02628672",
+              "article-title": "Dialysable lymphocyte extract (DLyE) in infantile onset autism: a pilot study.",
+              "volume": "9",
+              "author": "Fudenberg",
+              "year": "1996",
+              "journal-title": "Biotherapy"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib17",
+              "first-page": "455",
+              "article-title": "Immunology and immunologic treatment of autism",
+              "author": "Gupta",
+              "year": "1996",
+              "journal-title": "Proc Natl Autism Assn Chicago"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib18",
+              "doi-asserted-by": "crossref",
+              "first-page": "28",
+              "DOI": "10.1007/BF01211371",
+              "article-title": "Detection of immunoreactive antigen with monoclonal antibody tomeasles virus in tissue from patients with Crohn's disease.",
+              "volume": "30",
+              "author": "Miyamoto",
+              "year": "1995",
+              "journal-title": "J Gastroenterol"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib19",
+              "doi-asserted-by": "crossref",
+              "first-page": "508",
+              "DOI": "10.1016/S0140-6736(94)91898-8",
+              "article-title": "Crohn's disease following early measles exposure.",
+              "volume": "344",
+              "author": "Ekbom",
+              "year": "1994",
+              "journal-title": "Lancet"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib20",
+              "doi-asserted-by": "crossref",
+              "first-page": "1071",
+              "DOI": "10.1016/S0140-6736(95)90816-1",
+              "article-title": "Is measles vaccination a risk factor for inflammatory bowel diseases?",
+              "volume": "345",
+              "author": "Thompson",
+              "year": "1995",
+              "journal-title": "Lancet"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib21",
+              "doi-asserted-by": "crossref",
+              "first-page": "877",
+              "DOI": "10.1007/BF01718162",
+              "article-title": "Polymerase chain reaction detection of the haemagglutinin gene from an attenuated measles vaccines strain in the peripheral mononuclear cells of children with autoimmune hepatitis.",
+              "volume": "141",
+              "author": "Kawashima",
+              "year": "1996",
+              "journal-title": "Arch Virol"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib22",
+              "doi-asserted-by": "crossref",
+              "first-page": "327",
+              "DOI": "10.1136/bmj.312.7027.327",
+              "article-title": "Autism spectrum disorders: no evidence for or against an increase in prevalence.",
+              "volume": "312",
+              "author": "Wing",
+              "year": "1996",
+              "journal-title": "BMJ"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib23",
+              "doi-asserted-by": "crossref",
+              "first-page": "730",
+              "DOI": "10.1016/S0140-6736(05)60171-7",
+              "article-title": "Measles vaccination and neurological events.",
+              "volume": "349",
+              "author": "Miller",
+              "year": "1997",
+              "journal-title": "Lancet"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib24",
+              "doi-asserted-by": "crossref",
+              "first-page": "438",
+              "DOI": "10.1111/j.1365-2249.1991.tb05657.x",
+              "article-title": "Increased frequency of the null allele at the complement C4B locus in autism.",
+              "volume": "83",
+              "author": "Warren",
+              "year": "1991",
+              "journal-title": "Clin Exp Immunol"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib25",
+              "doi-asserted-by": "crossref",
+              "first-page": "1072",
+              "DOI": "10.1016/S0140-6736(80)92287-4",
+              "article-title": "Problems with the serum vitamin B12 assay.",
+              "volume": "ii",
+              "author": "England",
+              "year": "1980",
+              "journal-title": "Lancet"
+            },
+            {
+              "key": "10.1016/S0140-6736(97)11096-0_bib26",
+              "first-page": "43",
+              "article-title": "Mental retardation, megaloblastic anaemic, homocysteine metabolism due to an error in B12 metabolism.",
+              "volume": "47",
+              "author": "Dillon",
+              "year": "1974",
+              "journal-title": "Clin Sci Mol Med"
+            }
+          ],
+          "updated-by": [
+            {
+              "DOI": "10.1016/s0140-6736(04)15715-2",
+              "type": "correction",
+              "label": "Correction",
+              "source": "retraction-watch",
+              "updated": {
+                "date-parts": [
+                  [
+                    2004,
+                    3,
+                    6
+                  ]
+                ],
+                "date-time": "2004-03-06T00:00:00Z",
+                "timestamp": 1078531200000
+              },
+              "record-id": "17269"
+            },
+            {
+              "DOI": "10.1016/s0140-6736(10)60175-4",
+              "type": "retraction",
+              "label": "Retraction",
+              "source": "retraction-watch",
+              "updated": {
+                "date-parts": [
+                  [
+                    2010,
+                    2,
+                    6
+                  ]
+                ],
+                "date-time": "2010-02-06T00:00:00Z",
+                "timestamp": 1265414400000
+              },
+              "record-id": "4036"
+            }
+          ],
+          "container-title": [
+            "The Lancet"
+          ],
+          "original-title": [],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0140673697110960?httpAccept=text/xml",
+              "content-type": "text/xml",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://api.elsevier.com/content/article/PII:S0140673697110960?httpAccept=text/plain",
+              "content-type": "text/plain",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                1
+              ]
+            ],
+            "date-time": "2019-05-01T12:43:25Z",
+            "timestamp": 1556714605000
+          },
+          "score": 1,
+          "resource": {
+            "primary": {
+              "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0140673697110960"
+            }
+          },
+          "subtitle": [],
+          "short-title": [],
+          "issued": {
+            "date-parts": [
+              [
+                1998,
+                2
+              ]
+            ]
+          },
+          "references-count": 26,
+          "journal-issue": {
+            "issue": "9103",
+            "published-print": {
+              "date-parts": [
+                [
+                  1998,
+                  2
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "S0140673697110960"
+          ],
+          "URL": "https://doi.org/10.1016/s0140-6736(97)11096-0",
+          "relation": {},
+          "ISSN": [
+            "0140-6736"
+          ],
+          "issn-type": [
+            {
+              "value": "0140-6736",
+              "type": "print"
+            }
+          ],
+          "subject": [],
+          "published": {
+            "date-parts": [
+              [
+                1998,
+                2
+              ]
+            ]
+          }
+        }
+      },
+      "provenance": "live-recorded",
+      "recorded_at": "2026-12-02T09:40:14Z"
+    },
+    "GET https://api.crossref.org/works/10.1038%2F171737a0": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "status": "ok",
+        "message-type": "work",
+        "message-version": "1.0.0",
+        "message": {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2026-12-01T18:18:15Z",
+            "timestamp": 1796149095870,
+            "version": "4.11.3"
+          },
+          "reference-count": 6,
+          "publisher": "Springer Science and Business Media LLC",
+          "issue": "4356",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    1953,
+                    4,
+                    25
+                  ]
+                ],
+                "date-time": "1953-04-25T00:00:00Z",
+                "timestamp": -526608000000
+              },
+              "content-version": "tdm",
+              "delay-in-days": 0,
+              "URL": "https://www.springer.com/tdm"
+            },
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    1953,
+                    4,
+                    25
+                  ]
+                ],
+                "date-time": "1953-04-25T00:00:00Z",
+                "timestamp": -526608000000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "https://www.springer.com/tdm"
+            }
+          ],
+          "content-domain": {
+            "domain": [
+              "link.springer.com"
+            ],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [
+            "Nature"
+          ],
+          "published-print": {
+            "date-parts": [
+              [
+                1953,
+                4,
+                25
+              ]
+            ]
+          },
+          "DOI": "10.1038/171737a0",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2006,
+                5,
+                30
+              ]
+            ],
+            "date-time": "2006-05-30T09:30:37Z",
+            "timestamp": 1148981437000
+          },
+          "page": "737-738",
+          "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+          "source": "Crossref",
+          "is-referenced-by-count": 11423,
+          "title": [
+            "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid"
+          ],
+          "prefix": "10.1038",
+          "volume": "171",
+          "author": [
+            {
+              "given": "J. D.",
+              "family": "WATSON",
+              "sequence": "first",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "F. H. C.",
+              "family": "CRICK",
+              "sequence": "additional",
+              "affiliation": [],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "297",
+          "published-online": {
+            "date-parts": [
+              [
+                1953,
+                4,
+                25
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "BF171737a0_CR1",
+              "doi-asserted-by": "publisher",
+              "first-page": "346",
+              "DOI": "10.1038/171346a0",
+              "volume": "171",
+              "author": "L Pauling",
+              "year": "1953",
+              "unstructured": "Pauling, L., and Corey, R. B., Nature, 171, 346 (1953); Proc. U.S. Nat. Acad. Sci., 39, 84 (1953).",
+              "journal-title": "Nature"
+            },
+            {
+              "key": "BF171737a0_CR2",
+              "doi-asserted-by": "publisher",
+              "first-page": "634",
+              "DOI": "10.3891/acta.chem.scand.06-0634",
+              "volume": "6",
+              "author": "S Furberg",
+              "year": "1952",
+              "unstructured": "Furberg, S., Acta Chem. Scand., 6, 634 (1952).",
+              "journal-title": "Acta Chem. Scand."
+            },
+            {
+              "key": "BF171737a0_CR3",
+              "doi-asserted-by": "publisher",
+              "first-page": "402",
+              "DOI": "10.1016/0006-3002(52)90184-4",
+              "volume": "9",
+              "author": "E Chargaff",
+              "year": "1952",
+              "unstructured": "Chargaff, E., for references see Zamenhof, S., Brawerman, G., and Chargaff, E., Biochim. et Biophys. Acta, 9, 402 (1952).",
+              "journal-title": "Biochim. et Biophys. Acta"
+            },
+            {
+              "key": "BF171737a0_CR4",
+              "doi-asserted-by": "publisher",
+              "first-page": "201",
+              "DOI": "10.1085/jgp.36.2.201",
+              "volume": "36",
+              "author": "GR Wyatt",
+              "year": "1952",
+              "unstructured": "Wyatt, G. R., J. Gen. Physiol., 36, 201 (1952).",
+              "journal-title": "J. Gen. Physiol."
+            },
+            {
+              "key": "BF171737a0_CR5",
+              "unstructured": "Astbury, W. T., Symp. Soc. Exp. Boil. 1, Nucleic Acid, 66 (Camb. Univ. Press, 1947)."
+            },
+            {
+              "key": "BF171737a0_CR6",
+              "doi-asserted-by": "publisher",
+              "first-page": "192",
+              "DOI": "10.1016/0006-3002(53)90232-7",
+              "volume": "10",
+              "author": "MHF Wilkins",
+              "year": "1953",
+              "unstructured": "Wilkins, M. H. F., and Randall, J. T., Biochim. et Biophys. Acta, 10, 192 (1953).",
+              "journal-title": "Biochim. et Biophys. Acta"
+            }
+          ],
+          "container-title": [
+            "Nature"
+          ],
+          "original-title": [],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://www.nature.com/articles/171737a0",
+              "content-type": "text/html",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://www.nature.com/articles/171737a0.pdf",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://www.nature.com/articles/171737a0.pdf",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2021,
+                10,
+                12
+              ]
+            ],
+            "date-time": "2021-10-12T19:03:35Z",
+            "timestamp": 1634065415000
+          },
+          "score": 1,
+          "resource": {
+            "primary": {
+              "URL": "https://www.nature.com/articles/171737a0"
+            }
+          },
+          "subtitle": [],
+          "short-title": [],
+          "issued": {
+            "date-parts": [
+              [
+                1953,
+                4,
+                25
+              ]
+            ]
+          },
+          "references-count": 6,
+          "journal-issue": {
+            "issue": "4356",
+            "published-print": {
+              "date-parts": [
+                [
+                  1953,
+                  4,
+                  25
+                ]
+              ]
+            }
+          },
+          "alternative-id": [
+            "BF171737a0"
+          ],
+          "URL": "https://doi.org/10.1038/171737a0",
+          "relation": {},
+          "ISSN": [
+            "0028-0836",
+            "1476-4687"
+          ],
+          "issn-type": [
+            {
+              "value": "0028-0836",
+              "type": "print"
+            },
+            {
+              "value": "1476-4687",
+              "type": "electronic"
+            }
+          ],
+          "subject": [],
+          "published": {
+            "date-parts": [
+              [
+                1953,
+                4,
+                25
+              ]
+            ]
+          },
+          "assertion": [
+            {
+              "value": "25 April 1953",
+              "order": 1,
+              "name": "first_online",
+              "label": "First Online",
+              "group": {
+                "name": "ArticleHistory",
+                "label": "Article History"
+              }
+            }
+          ]
+        }
+      },
+      "provenance": "live-recorded",
+      "recorded_at": "2026-12-02T09:40:11Z"
+    },
+    "GET https://api.crossref.org/works/10.1111%2Fj.2517-6161.1995.tb02031.x": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "status": "ok",
+        "message-type": "work",
+        "message-version": "1.0.0",
+        "message": {
+          "indexed": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                2
+              ]
+            ],
+            "date-time": "2026-12-02T00:53:22Z",
+            "timestamp": 1796172802643,
+            "version": "4.11.3"
+          },
+          "reference-count": 14,
+          "publisher": "Oxford University Press (OUP)",
+          "issue": "1",
+          "license": [
+            {
+              "start": {
+                "date-parts": [
+                  [
+                    1995,
+                    1,
+                    1
+                  ]
+                ],
+                "date-time": "1995-01-01T00:00:00Z",
+                "timestamp": 788918400000
+              },
+              "content-version": "vor",
+              "delay-in-days": 0,
+              "URL": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model"
+            }
+          ],
+          "content-domain": {
+            "domain": [],
+            "crossmark-restriction": false
+          },
+          "short-container-title": [],
+          "published-print": {
+            "date-parts": [
+              [
+                1995,
+                1,
+                1
+              ]
+            ]
+          },
+          "abstract": "<jats:title>SUMMARY</jats:title>\n                  <jats:p>The common approach to the multiplicity problem calls for controlling the familywise error rate (FWER). This approach, though, has faults, and we point out a few. A different approach to problems of multiple significance testing is presented. It calls for controlling the expected proportion of falsely rejected hypotheses — the false discovery rate. This error rate is equivalent to the FWER when all hypotheses are true but is smaller otherwise. Therefore, in problems where the control of the false discovery rate rather than that of the FWER is desired, there is potential for a gain in power. A simple sequential Bonferronitype procedure is proved to control the false discovery rate for independent test statistics, and a simulation study shows that the gain in power is substantial. The use of the new procedure and the appropriateness of the criterion are illustrated with examples.</jats:p>",
+          "DOI": "10.1111/j.2517-6161.1995.tb02031.x",
+          "type": "journal-article",
+          "created": {
+            "date-parts": [
+              [
+                2018,
+                12,
+                7
+              ]
+            ],
+            "date-time": "2018-12-07T01:30:39Z",
+            "timestamp": 1544146239000
+          },
+          "page": "289-300",
+          "source": "Crossref",
+          "is-referenced-by-count": 100681,
+          "title": [
+            "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing"
+          ],
+          "prefix": "10.1093",
+          "volume": "57",
+          "author": [
+            {
+              "given": "Yoav",
+              "family": "Benjamini",
+              "sequence": "first",
+              "affiliation": [
+                {
+                  "name": "Tel Aviv University , Israel"
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            },
+            {
+              "given": "Yosef",
+              "family": "Hochberg",
+              "sequence": "additional",
+              "affiliation": [
+                {
+                  "name": "Tel Aviv University , Israel"
+                }
+              ],
+              "role": [
+                {
+                  "vocabulary": "crossref",
+                  "role": "author"
+                }
+              ]
+            }
+          ],
+          "member": "286",
+          "published-online": {
+            "date-parts": [
+              [
+                2018,
+                12,
+                5
+              ]
+            ]
+          },
+          "reference": [
+            {
+              "key": "2024090922052288200_rssb02031-cit-0001",
+              "doi-asserted-by": "crossref",
+              "first-page": "1450",
+              "DOI": "10.1056/NEJM198512053132305",
+              "article-title": "Comparing the means of several groups",
+              "volume": "311",
+              "author": "Godfrey",
+              "year": "1985",
+              "journal-title": "New Engl. J. Med."
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0002",
+              "doi-asserted-by": "crossref",
+              "first-page": "800",
+              "DOI": "10.1093/biomet/75.4.800",
+              "article-title": "A sharper Bonferroni procedure for multiple tests of significance",
+              "volume": "75",
+              "author": "Hochberg",
+              "year": "1988",
+              "journal-title": "Biometrika"
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0003",
+              "doi-asserted-by": "crossref",
+              "first-page": "811",
+              "DOI": "10.1002/sim.4780090710",
+              "article-title": "More powerful procedures for multiple significance testing",
+              "volume": "9",
+              "author": "Hochberg",
+              "year": "1990",
+              "journal-title": "Statist. Med."
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0004",
+              "doi-asserted-by": "crossref",
+              "DOI": "10.1002/9780470316672",
+              "volume-title": "Multiple Comparison Procedures.",
+              "author": "Hochberg",
+              "year": "1987"
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0005",
+              "first-page": "65",
+              "article-title": "A simple sequentially rejective multiple test procedure",
+              "volume": "6",
+              "author": "Holm",
+              "year": "1979",
+              "journal-title": "Scand. J. Statist."
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0006",
+              "doi-asserted-by": "crossref",
+              "first-page": "383",
+              "DOI": "10.1093/biomet/75.2.383",
+              "article-title": "A stagewise rejective multiple test procedure based on a modified Bonferroni test",
+              "volume": "75",
+              "author": "Hommel",
+              "year": "1988",
+              "journal-title": "Biometrika"
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0007",
+              "doi-asserted-by": "crossref",
+              "first-page": "885",
+              "DOI": "10.1016/0735-1097(92)90265-O",
+              "article-title": "Improved thrombolysis in acute myocardial infarction front-loaded administration of Alteplase: results of the rt-PA-APSAC patency study (TAPS)",
+              "volume": "19",
+              "author": "Neuhaus",
+              "year": "1992",
+              "journal-title": "J. Am. Coll. Card."
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0008",
+              "first-page": "381",
+              "article-title": "Statistical problems in reporting of clinical trials",
+              "volume": "84",
+              "author": "Pocock",
+              "year": "1987",
+              "journal-title": "J. Am. Statist. Ass."
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0009",
+              "doi-asserted-by": "crossref",
+              "first-page": "663",
+              "DOI": "10.1093/biomet/77.3.663",
+              "article-title": "A sequentially rejective test procedure based on a modified Bonferroni inequality",
+              "volume": "77",
+              "author": "Rom",
+              "year": "1990",
+              "journal-title": "Biometrika"
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0010",
+              "doi-asserted-by": "crossref",
+              "first-page": "174",
+              "DOI": "10.1080/00031305.1990.10475712",
+              "article-title": "Multiple comparison procedures: the practical solution",
+              "volume": "44",
+              "author": "Saville",
+              "year": "1990",
+              "journal-title": "Am. Statistn"
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0011",
+              "doi-asserted-by": "crossref",
+              "first-page": "751",
+              "DOI": "10.1093/biomet/73.3.751",
+              "article-title": "An improved Bonferroni procedure for multiple tests of significance",
+              "volume": "73",
+              "author": "Simes",
+              "year": "1986",
+              "journal-title": "Biometrika"
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0012",
+              "doi-asserted-by": "crossref",
+              "first-page": "545",
+              "DOI": "10.1016/0002-9343(87)90768-6",
+              "article-title": "Impact of multiple comparisons in randomized clinical trials",
+              "volume": "83",
+              "author": "Smith",
+              "year": "1987",
+              "journal-title": "Am. J. Med."
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0013",
+              "first-page": "608",
+              "article-title": "Statistical “discoveries” and effect size estimation",
+              "volume": "84",
+              "author": "Soriç",
+              "year": "1989",
+              "journal-title": "J. Am. Statist. Ass."
+            },
+            {
+              "key": "2024090922052288200_rssb02031-cit-0014",
+              "doi-asserted-by": "crossref",
+              "first-page": "398",
+              "DOI": "10.1214/aoms/1177692621",
+              "article-title": "On the optimality of some multiple comparison procedure",
+              "volume": "43",
+              "author": "Spjøtvoll",
+              "year": "1972",
+              "journal-title": "Ann. Math. Statist."
+            }
+          ],
+          "container-title": [
+            "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+          ],
+          "original-title": [],
+          "language": "en",
+          "link": [
+            {
+              "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.2517-6161.1995.tb02031.x",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "text-mining"
+            },
+            {
+              "URL": "https://academic.oup.com/jrsssb/article-pdf/57/1/289/49173396/jrsssb_57_1_289.pdf",
+              "content-type": "application/pdf",
+              "content-version": "vor",
+              "intended-application": "syndication"
+            },
+            {
+              "URL": "https://academic.oup.com/jrsssb/article-pdf/57/1/289/49173396/jrsssb_57_1_289.pdf",
+              "content-type": "unspecified",
+              "content-version": "vor",
+              "intended-application": "similarity-checking"
+            }
+          ],
+          "deposited": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                9
+              ]
+            ],
+            "date-time": "2024-09-09T18:39:10Z",
+            "timestamp": 1725907150000
+          },
+          "score": 1,
+          "resource": {
+            "primary": {
+              "URL": "https://academic.oup.com/jrsssb/article/57/1/289/7035855"
+            }
+          },
+          "subtitle": [],
+          "short-title": [],
+          "issued": {
+            "date-parts": [
+              [
+                1995,
+                1,
+                1
+              ]
+            ]
+          },
+          "references-count": 14,
+          "journal-issue": {
+            "issue": "1",
+            "published-online": {
+              "date-parts": [
+                [
+                  2018,
+                  12,
+                  5
+                ]
+              ]
+            },
+            "published-print": {
+              "date-parts": [
+                [
+                  1995,
+                  1,
+                  1
+                ]
+              ]
+            }
+          },
+          "URL": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+          "relation": {},
+          "ISSN": [
+            "1369-7412",
+            "1467-9868"
+          ],
+          "issn-type": [
+            {
+              "value": "1369-7412",
+              "type": "print"
+            },
+            {
+              "value": "1467-9868",
+              "type": "electronic"
+            }
+          ],
+          "subject": [],
+          "published-other": {
+            "date-parts": [
+              [
+                1995,
+                1
+              ]
+            ]
+          },
+          "published": {
+            "date-parts": [
+              [
+                1995,
+                1,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "provenance": "live-recorded",
+      "recorded_at": "2026-12-02T09:40:13Z"
+    },
+    "GET https://api.crossref.org/works/10.9999%2Fsnifftest.nonexistent.0001": {
+      "status": 404,
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "body": "Resource not found.",
+      "provenance": "live-recorded",
+      "recorded_at": "2026-12-02T09:40:15Z"
+    },
+    "GET https://api.crossref.org/works?query.bibliographic=Benjamini%2C+Y.%2C+%26+Hochberg%2C+Y.+%281995%29.+Controlling+the+false+discovery+rate%3A+a+practical+and+powerful+approach+to+multiple+testing.+Journal+of+the+Royal+Statistical+Society%3A+Series+B%2C+57%281%29%2C+289-300.&rows=3": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "status": "ok",
+        "message-type": "work-list",
+        "message-version": "1.0.0",
+        "message": {
+          "facets": {},
+          "total-results": 101471,
+          "items": [
+            {
+              "indexed": {
+                "date-parts": [
+                  [
+                    2026,
+                    12,
+                    2
+                  ]
+                ],
+                "date-time": "2026-12-02T00:53:22Z",
+                "timestamp": 1796172802643,
+                "version": "4.11.3"
+              },
+              "reference-count": 14,
+              "publisher": "Oxford University Press (OUP)",
+              "issue": "1",
+              "license": [
+                {
+                  "start": {
+                    "date-parts": [
+                      [
+                        1995,
+                        1,
+                        1
+                      ]
+                    ],
+                    "date-time": "1995-01-01T00:00:00Z",
+                    "timestamp": 788918400000
+                  },
+                  "content-version": "vor",
+                  "delay-in-days": 0,
+                  "URL": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model"
+                }
+              ],
+              "content-domain": {
+                "domain": [],
+                "crossmark-restriction": false
+              },
+              "published-print": {
+                "date-parts": [
+                  [
+                    1995,
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "abstract": "<jats:title>SUMMARY</jats:title>\n                  <jats:p>The common approach to the multiplicity problem calls for controlling the familywise error rate (FWER). This approach, though, has faults, and we point out a few. A different approach to problems of multiple significance testing is presented. It calls for controlling the expected proportion of falsely rejected hypotheses — the false discovery rate. This error rate is equivalent to the FWER when all hypotheses are true but is smaller otherwise. Therefore, in problems where the control of the false discovery rate rather than that of the FWER is desired, there is potential for a gain in power. A simple sequential Bonferronitype procedure is proved to control the false discovery rate for independent test statistics, and a simulation study shows that the gain in power is substantial. The use of the new procedure and the appropriateness of the criterion are illustrated with examples.</jats:p>",
+              "DOI": "10.1111/j.2517-6161.1995.tb02031.x",
+              "type": "journal-article",
+              "created": {
+                "date-parts": [
+                  [
+                    2018,
+                    12,
+                    7
+                  ]
+                ],
+                "date-time": "2018-12-07T01:30:39Z",
+                "timestamp": 1544146239000
+              },
+              "page": "289-300",
+              "source": "Crossref",
+              "is-referenced-by-count": 100681,
+              "title": [
+                "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing"
+              ],
+              "prefix": "10.1093",
+              "volume": "57",
+              "author": [
+                {
+                  "given": "Yoav",
+                  "family": "Benjamini",
+                  "sequence": "first",
+                  "affiliation": [
+                    {
+                      "name": "Tel Aviv University , Israel"
+                    }
+                  ],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                },
+                {
+                  "given": "Yosef",
+                  "family": "Hochberg",
+                  "sequence": "additional",
+                  "affiliation": [
+                    {
+                      "name": "Tel Aviv University , Israel"
+                    }
+                  ],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "member": "286",
+              "published-online": {
+                "date-parts": [
+                  [
+                    2018,
+                    12,
+                    5
+                  ]
+                ]
+              },
+              "reference": [
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0001",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "1450",
+                  "DOI": "10.1056/NEJM198512053132305",
+                  "article-title": "Comparing the means of several groups",
+                  "volume": "311",
+                  "author": "Godfrey",
+                  "year": "1985",
+                  "journal-title": "New Engl. J. Med."
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0002",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "800",
+                  "DOI": "10.1093/biomet/75.4.800",
+                  "article-title": "A sharper Bonferroni procedure for multiple tests of significance",
+                  "volume": "75",
+                  "author": "Hochberg",
+                  "year": "1988",
+                  "journal-title": "Biometrika"
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0003",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "811",
+                  "DOI": "10.1002/sim.4780090710",
+                  "article-title": "More powerful procedures for multiple significance testing",
+                  "volume": "9",
+                  "author": "Hochberg",
+                  "year": "1990",
+                  "journal-title": "Statist. Med."
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0004",
+                  "doi-asserted-by": "crossref",
+                  "DOI": "10.1002/9780470316672",
+                  "volume-title": "Multiple Comparison Procedures.",
+                  "author": "Hochberg",
+                  "year": "1987"
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0005",
+                  "first-page": "65",
+                  "article-title": "A simple sequentially rejective multiple test procedure",
+                  "volume": "6",
+                  "author": "Holm",
+                  "year": "1979",
+                  "journal-title": "Scand. J. Statist."
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0006",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "383",
+                  "DOI": "10.1093/biomet/75.2.383",
+                  "article-title": "A stagewise rejective multiple test procedure based on a modified Bonferroni test",
+                  "volume": "75",
+                  "author": "Hommel",
+                  "year": "1988",
+                  "journal-title": "Biometrika"
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0007",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "885",
+                  "DOI": "10.1016/0735-1097(92)90265-O",
+                  "article-title": "Improved thrombolysis in acute myocardial infarction front-loaded administration of Alteplase: results of the rt-PA-APSAC patency study (TAPS)",
+                  "volume": "19",
+                  "author": "Neuhaus",
+                  "year": "1992",
+                  "journal-title": "J. Am. Coll. Card."
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0008",
+                  "first-page": "381",
+                  "article-title": "Statistical problems in reporting of clinical trials",
+                  "volume": "84",
+                  "author": "Pocock",
+                  "year": "1987",
+                  "journal-title": "J. Am. Statist. Ass."
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0009",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "663",
+                  "DOI": "10.1093/biomet/77.3.663",
+                  "article-title": "A sequentially rejective test procedure based on a modified Bonferroni inequality",
+                  "volume": "77",
+                  "author": "Rom",
+                  "year": "1990",
+                  "journal-title": "Biometrika"
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0010",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "174",
+                  "DOI": "10.1080/00031305.1990.10475712",
+                  "article-title": "Multiple comparison procedures: the practical solution",
+                  "volume": "44",
+                  "author": "Saville",
+                  "year": "1990",
+                  "journal-title": "Am. Statistn"
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0011",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "751",
+                  "DOI": "10.1093/biomet/73.3.751",
+                  "article-title": "An improved Bonferroni procedure for multiple tests of significance",
+                  "volume": "73",
+                  "author": "Simes",
+                  "year": "1986",
+                  "journal-title": "Biometrika"
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0012",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "545",
+                  "DOI": "10.1016/0002-9343(87)90768-6",
+                  "article-title": "Impact of multiple comparisons in randomized clinical trials",
+                  "volume": "83",
+                  "author": "Smith",
+                  "year": "1987",
+                  "journal-title": "Am. J. Med."
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0013",
+                  "first-page": "608",
+                  "article-title": "Statistical “discoveries” and effect size estimation",
+                  "volume": "84",
+                  "author": "Soriç",
+                  "year": "1989",
+                  "journal-title": "J. Am. Statist. Ass."
+                },
+                {
+                  "key": "2024090922052288200_rssb02031-cit-0014",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "398",
+                  "DOI": "10.1214/aoms/1177692621",
+                  "article-title": "On the optimality of some multiple comparison procedure",
+                  "volume": "43",
+                  "author": "Spjøtvoll",
+                  "year": "1972",
+                  "journal-title": "Ann. Math. Statist."
+                }
+              ],
+              "container-title": [
+                "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+              ],
+              "language": "en",
+              "link": [
+                {
+                  "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.2517-6161.1995.tb02031.x",
+                  "content-type": "application/pdf",
+                  "content-version": "vor",
+                  "intended-application": "text-mining"
+                },
+                {
+                  "URL": "https://academic.oup.com/jrsssb/article-pdf/57/1/289/49173396/jrsssb_57_1_289.pdf",
+                  "content-type": "application/pdf",
+                  "content-version": "vor",
+                  "intended-application": "syndication"
+                },
+                {
+                  "URL": "https://academic.oup.com/jrsssb/article-pdf/57/1/289/49173396/jrsssb_57_1_289.pdf",
+                  "content-type": "unspecified",
+                  "content-version": "vor",
+                  "intended-application": "similarity-checking"
+                }
+              ],
+              "deposited": {
+                "date-parts": [
+                  [
+                    2024,
+                    9,
+                    9
+                  ]
+                ],
+                "date-time": "2024-09-09T18:39:10Z",
+                "timestamp": 1725907150000
+              },
+              "score": 119.10269,
+              "resource": {
+                "primary": {
+                  "URL": "https://academic.oup.com/jrsssb/article/57/1/289/7035855"
+                }
+              },
+              "issued": {
+                "date-parts": [
+                  [
+                    1995,
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "references-count": 14,
+              "journal-issue": {
+                "issue": "1",
+                "published-online": {
+                  "date-parts": [
+                    [
+                      2018,
+                      12,
+                      5
+                    ]
+                  ]
+                },
+                "published-print": {
+                  "date-parts": [
+                    [
+                      1995,
+                      1,
+                      1
+                    ]
+                  ]
+                }
+              },
+              "URL": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+              "ISSN": [
+                "1369-7412",
+                "1467-9868"
+              ],
+              "issn-type": [
+                {
+                  "value": "1369-7412",
+                  "type": "print"
+                },
+                {
+                  "value": "1467-9868",
+                  "type": "electronic"
+                }
+              ],
+              "published-other": {
+                "date-parts": [
+                  [
+                    1995,
+                    1
+                  ]
+                ]
+              },
+              "published": {
+                "date-parts": [
+                  [
+                    1995,
+                    1,
+                    1
+                  ]
+                ]
+              }
+            },
+            {
+              "indexed": {
+                "date-parts": [
+                  [
+                    2026,
+                    11,
+                    23
+                  ]
+                ],
+                "date-time": "2026-11-23T11:16:02Z",
+                "timestamp": 1795432562312,
+                "version": "4.10.3"
+              },
+              "reference-count": 55,
+              "publisher": "Oxford University Press (OUP)",
+              "issue": "4",
+              "license": [
+                {
+                  "start": {
+                    "date-parts": [
+                      [
+                        2010,
+                        8,
+                        5
+                      ]
+                    ],
+                    "date-time": "2010-08-05T00:00:00Z",
+                    "timestamp": 1280966400000
+                  },
+                  "content-version": "vor",
+                  "delay-in-days": 0,
+                  "URL": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model"
+                }
+              ],
+              "content-domain": {
+                "domain": [],
+                "crossmark-restriction": false
+              },
+              "published-print": {
+                "date-parts": [
+                  [
+                    2010,
+                    9,
+                    1
+                  ]
+                ]
+              },
+              "abstract": "<jats:title>Summary</jats:title>\n                  <jats:p>I describe the background for the paper ‘Controlling the false discovery rate: a new and powerful approach to multiple comparisons’ by Benjamini and Hochberg that was published in the Journal of the Royal Statistical Society, Series B, in 1995. I review the progress since made on the false discovery rate, as well as the major conceptual developments that followed.</jats:p>",
+              "DOI": "10.1111/j.1467-9868.2010.00746.x",
+              "type": "journal-article",
+              "created": {
+                "date-parts": [
+                  [
+                    2010,
+                    8,
+                    6
+                  ]
+                ],
+                "date-time": "2010-08-06T10:56:07Z",
+                "timestamp": 1281092167000
+              },
+              "page": "405-416",
+              "source": "Crossref",
+              "is-referenced-by-count": 578,
+              "title": [
+                "Discovering the False Discovery Rate"
+              ],
+              "prefix": "10.1093",
+              "volume": "72",
+              "author": [
+                {
+                  "given": "Yoav",
+                  "family": "Benjamini",
+                  "sequence": "first",
+                  "affiliation": [
+                    {
+                      "name": "Tel Aviv University , Israel"
+                    }
+                  ],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "member": "286",
+              "published-online": {
+                "date-parts": [
+                  [
+                    2010,
+                    8,
+                    5
+                  ]
+                ]
+              },
+              "reference": [
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "351",
+                  "DOI": "10.1016/0167-9473(96)00003-5",
+                  "article-title": "Adaptive thresholding of wavelet coefficients",
+                  "volume": "22",
+                  "author": "Abramovich",
+                  "year": "1996",
+                  "journal-title": "Computnl Statist. Data Anal."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "584",
+                  "DOI": "10.1214/009053606000000074",
+                  "article-title": "Adapting to unknown sparsity by controlling the false discovery rate",
+                  "volume": "34",
+                  "author": "Abramovich",
+                  "year": "2006",
+                  "journal-title": "Ann. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "DOI": "10.1002/bimj.200900299",
+                  "article-title": "Simultaneous and selective inference: current successes and future challenges",
+                  "author": "Benjamini",
+                  "year": "2010",
+                  "journal-title": "Biometr. J."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "179",
+                  "DOI": "10.1214/08-AOAS194",
+                  "article-title": "A simple forward selection procedure based on false discovery rate control",
+                  "volume": "3",
+                  "author": "Benjamini",
+                  "year": "2009",
+                  "journal-title": "Ann. Appl. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "first-page": "4255",
+                  "article-title": "Selective inference in complex research",
+                  "volume": "367",
+                  "author": "Benjamini",
+                  "year": "2009",
+                  "journal-title": "Phil. Trans. R. Soc. Lond. A"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "289",
+                  "DOI": "10.1111/j.2517-6161.1995.tb02031.x",
+                  "article-title": "Controlling the false discovery rate: a practical and powerful approach to multiple testing",
+                  "volume": "57",
+                  "author": "Benjamini",
+                  "year": "1995",
+                  "journal-title": "J. R. Statist. Soc. B"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "60",
+                  "DOI": "10.2307/1165312",
+                  "article-title": "On the adaptive control of the false discovery rate in multiple testing with independent statistics",
+                  "volume": "25",
+                  "author": "Benjamini",
+                  "year": "2000",
+                  "journal-title": "J. Educ. Behav. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "491",
+                  "DOI": "10.1093/biomet/93.3.491",
+                  "article-title": "Adaptive linear step-up procedures that control the false discovery rate",
+                  "volume": "93",
+                  "author": "Benjamini",
+                  "year": "2006",
+                  "journal-title": "Biometrika"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "1165",
+                  "DOI": "10.1214/aos/1013699998",
+                  "article-title": "The control of the False Discovery Rate in multiple testing under dependency",
+                  "volume": "29",
+                  "author": "Benjamini",
+                  "year": "2001",
+                  "journal-title": "Ann. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "71",
+                  "DOI": "10.1198/016214504000001907",
+                  "article-title": "False discovery rate controlling confidence intervals for selected parameters",
+                  "volume": "100",
+                  "author": "Benjamini",
+                  "year": "2005",
+                  "journal-title": "J. Am. Statist. Ass."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "first-page": "2837",
+                  "article-title": "Adaptive FDR control under independence and dependence",
+                  "volume": "10",
+                  "author": "Blanchard",
+                  "year": "2009",
+                  "journal-title": "J. Mach. Learn. Res."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "962",
+                  "DOI": "10.1214/009053604000000265",
+                  "article-title": "Higher criticism for detecting sparse heterogeneous mixtures",
+                  "volume": "32",
+                  "author": "Donoho",
+                  "year": "2004",
+                  "journal-title": "Ann. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "2980",
+                  "DOI": "10.1214/009053606000000920",
+                  "article-title": "Asymptotic minimaxity of false discovery rate thresholding for sparse exponential data",
+                  "volume": "34",
+                  "author": "Donoho",
+                  "year": "2006",
+                  "journal-title": "Ann. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "first-page": "1",
+                  "article-title": "Microarrays, empirical Bayes and the two groups model",
+                  "volume": "23",
+                  "author": "Efron",
+                  "year": "2008",
+                  "journal-title": "Statist. Sci."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "619",
+                  "DOI": "10.1214/07-AOS586",
+                  "article-title": "An adaptive step-down procedure with proven FDR control under independence",
+                  "volume": "37",
+                  "author": "Gavrilov",
+                  "year": "2009",
+                  "journal-title": "Ann. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "499",
+                  "DOI": "10.1111/1467-9868.00347",
+                  "article-title": "Operating characteristics and extensions of the false discovery rate procedure",
+                  "volume": "64",
+                  "author": "Genovese",
+                  "year": "2002",
+                  "journal-title": "J. R. Statist. Soc. B"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "811",
+                  "DOI": "10.1002/sim.4780090710",
+                  "article-title": "More powerful procedures for multiple significance testing",
+                  "volume": "9",
+                  "author": "Hochberg",
+                  "year": "1990",
+                  "journal-title": "Statist. Med."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "volume-title": "Multiple Testing Procedures with Applications to Genomics",
+                  "author": "Van Der Laan",
+                  "year": "2007"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "107",
+                  "DOI": "10.1002/bimj.200510313",
+                  "article-title": "FDR control by the BH procedure for two-sided correlated tests with implications to gene expression data analysis",
+                  "volume": "49",
+                  "author": "Reiner-Benaim",
+                  "year": "2007",
+                  "journal-title": "Biometr. J."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "494",
+                  "DOI": "10.1214/aos/1028144846",
+                  "article-title": "Some probability inequalities for ordered MTP2 random variables: a proof of Sime’s conjecture",
+                  "volume": "26",
+                  "author": "Sarkar",
+                  "year": "1998",
+                  "journal-title": "Ann. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "493",
+                  "DOI": "10.1093/biomet/69.3.493",
+                  "article-title": "Plots of p-values to evaluate many tests simultaneously",
+                  "volume": "69",
+                  "author": "Schweder",
+                  "year": "1982",
+                  "journal-title": "Biometrika"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "first-page": "608",
+                  "article-title": "Statistical ‘‘discoveries’’ and effect size estimation",
+                  "volume": "84",
+                  "author": "Soriç",
+                  "year": "1989",
+                  "journal-title": "J. Am. Statist. Ass."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "479",
+                  "DOI": "10.1111/1467-9868.00346",
+                  "article-title": "A direct approach to false discovery rates",
+                  "volume": "64",
+                  "author": "Storey",
+                  "year": "2002",
+                  "journal-title": "J. R. Statist. Soc. B"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "187",
+                  "DOI": "10.1111/j.1467-9868.2004.00439.x",
+                  "article-title": "Strong control, conservative point estimation and simultaneous conservative consistency of false discovery rates: a unified approach",
+                  "volume": "66",
+                  "author": "Storey",
+                  "year": "2004",
+                  "journal-title": "J. R. Statist. Soc. B"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "9440",
+                  "DOI": "10.1073/pnas.1530509100",
+                  "article-title": "Statistical significance for genome-wide experiments",
+                  "volume": "100",
+                  "author": "Storey",
+                  "year": "2003",
+                  "journal-title": "Proc. Natn. Acad. Sci. USA"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "article-title": "Adjusted Bayesian inference for selected parameters",
+                  "author": "Yekutieli",
+                  "year": "2010",
+                  "journal-title": "Preprint arXiv: 0801.0499v4"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "171",
+                  "DOI": "10.1016/S0378-3758(99)00041-5",
+                  "article-title": "Resampling based False Discovery Rate controlling procedure for dependent test statistics",
+                  "volume": "82",
+                  "author": "Yekutieli",
+                  "year": "1999",
+                  "journal-title": "J. Statist. Planng Inf."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "1272",
+                  "DOI": "10.1198/016214507000000941",
+                  "article-title": "False discovery rates for spatial signals",
+                  "volume": "102",
+                  "author": "Benjamini",
+                  "year": "2007",
+                  "journal-title": "J. Am. Statist. Ass."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "289",
+                  "DOI": "10.1111/j.2517-6161.1995.tb02031.x",
+                  "article-title": "Controlling the false discovery rate: a practical and powerful approach to multiple testing",
+                  "volume": "57",
+                  "author": "Benjamini",
+                  "journal-title": "J. R. Statist. Soc. B"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "407",
+                  "DOI": "10.1111/1467-9469.00072",
+                  "article-title": "Multiple hypothesis testing with weights",
+                  "volume": "24",
+                  "author": "Benjamini",
+                  "year": "1997",
+                  "journal-title": "Scand. J. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "1165",
+                  "DOI": "10.1214/aos/1013699998",
+                  "article-title": "The control of the false discovery rate in multiple testing under dependency",
+                  "volume": "29",
+                  "author": "Benjamini",
+                  "year": "2001",
+                  "journal-title": "Ann. Statist."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "295",
+                  "DOI": "10.2307/1267823",
+                  "article-title": "Multiparameter hypothesis testing and acceptance sampling",
+                  "volume": "24",
+                  "author": "Berger",
+                  "year": "1982",
+                  "journal-title": "Technometrics"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "93",
+                  "DOI": "10.2307/2983471",
+                  "article-title": "Multiplicity considerations in the design and analysis of clinical trials",
+                  "volume": "159",
+                  "author": "Cook",
+                  "year": "1996",
+                  "journal-title": "J. R. Statist. Soc. A"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "223",
+                  "DOI": "10.1080/00401706.1965.10490250",
+                  "article-title": "A remark on multiple comparison methods",
+                  "volume": "7",
+                  "author": "Cox",
+                  "year": "1965",
+                  "journal-title": "Technometrics"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "first-page": "111",
+                  "article-title": "Statistical methods for identifying differentially expressed genes in replicated cdna microarray experiments",
+                  "volume": "12",
+                  "author": "Dudoit",
+                  "year": "2002",
+                  "journal-title": "Statist. Sin."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "870",
+                  "DOI": "10.1006/nimg.2001.1037",
+                  "article-title": "Thresholding of statistical maps in functional neuroimaging using false discovery rate",
+                  "volume": "15",
+                  "author": "Genovese",
+                  "year": "2002",
+                  "journal-title": "Neuroimage"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "509",
+                  "DOI": "10.1093/biomet/93.3.509",
+                  "article-title": "False discovery control with P-value weighting",
+                  "volume": "93",
+                  "author": "Genovese",
+                  "year": "2006",
+                  "journal-title": "Biometrika"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "volume-title": "Statistical methods for the analysis of microarray data",
+                  "author": "Green",
+                  "year": "2008"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "volume-title": "Multiple hypothesis testing with groups. Technical Report",
+                  "author": "Hu",
+                  "year": "2009"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "232",
+                  "DOI": "10.1016/j.jclinepi.2007.04.017",
+                  "article-title": "Control of the false discovery rate accounts for multiple testing in comparisons of healthcare providers",
+                  "volume": "61",
+                  "author": "Jones",
+                  "year": "2008",
+                  "journal-title": "J. Clin. Epidem."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "265",
+                  "DOI": "10.1093/biomet/asn007",
+                  "article-title": "Hierarchical testing of variable importance",
+                  "volume": "95",
+                  "author": "Meinshausen",
+                  "year": "2008",
+                  "journal-title": "Biometrika"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "1079",
+                  "DOI": "10.2307/2531158",
+                  "article-title": "Procedures for comparing samples with multiple endpoints",
+                  "volume": "40",
+                  "author": "O’Brien",
+                  "year": "1984",
+                  "journal-title": "Biometrics"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "1441",
+                  "DOI": "10.1016/j.jmva.2006.11.011",
+                  "article-title": "Scan clustering: a false discovery approach",
+                  "volume": "98",
+                  "author": "Pacificoa",
+                  "year": "2007",
+                  "journal-title": "J. Multiv. Anal."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "8466",
+                  "DOI": "10.1073/pnas.1032913100",
+                  "article-title": "Coordinated reduction of genes of oxidative metabolism in humans with insulin resistance and diabetes: potential role of pgc1and nrf1",
+                  "volume": "100",
+                  "author": "Patti",
+                  "year": "2003",
+                  "journal-title": "Proc. Natn. Acad. Sci. USA"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "2239",
+                  "DOI": "10.1093/bioinformatics/btm300",
+                  "article-title": "Associating quantitative behavioral traits with gene expression in the brain: searching for diamonds in the hay",
+                  "volume": "23",
+                  "author": "Reiner-Benaim",
+                  "year": "2007",
+                  "journal-title": "Bioinformatics"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "479",
+                  "DOI": "10.1111/1467-9868.00346",
+                  "article-title": "A direct approach to false discovery rates",
+                  "volume": "64",
+                  "author": "Storey",
+                  "journal-title": "J. R. Statist. Soc. B"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "9440",
+                  "DOI": "10.1073/pnas.1530509100",
+                  "article-title": "Statistical significance for genomewide studies",
+                  "volume": "100",
+                  "author": "Storey",
+                  "year": "2003",
+                  "journal-title": "Proc. Natn. Acad. Sci. USA"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "80",
+                  "DOI": "10.1093/biostatistics/kxn017",
+                  "article-title": "Gene profiling for determining pluripotent genes in a time course microarray experiment",
+                  "volume": "10",
+                  "author": "Tuke",
+                  "year": "2008",
+                  "journal-title": "Biostatistics"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "5116",
+                  "DOI": "10.1073/pnas.091062498",
+                  "article-title": "Significance analysis of microarrays applied to the ionizing radiation response",
+                  "volume": "98",
+                  "author": "Tusher",
+                  "year": "2001",
+                  "journal-title": "Proc. Natn. Acad. Sci. USA"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "434",
+                  "DOI": "10.1093/jnci/djh075",
+                  "article-title": "Assessing the probability that a positive report is false: an approach for molecular epidemiology studies",
+                  "volume": "96",
+                  "author": "Wacholder",
+                  "year": "2004",
+                  "journal-title": "J. Natn. Cancer Inst."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "1796",
+                  "DOI": "10.1172/JCI200319246",
+                  "article-title": "Obesity is associated with macrophage accumulation in adipose tissue",
+                  "volume": "112",
+                  "author": "Weisberg",
+                  "year": "2003",
+                  "journal-title": "J. Clin. Investgn"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "DOI": "10.1201/9781420035964",
+                  "volume-title": "Testing Statistical Hypotheses of Equivalence",
+                  "author": "Wellek",
+                  "year": "2002"
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "594",
+                  "DOI": "10.1037/0003-066X.54.8.594",
+                  "article-title": "Statistical methods in psychology journals—guidelines and explanations",
+                  "volume": "54",
+                  "author": "Wilkinson",
+                  "year": "1999",
+                  "journal-title": "Am. Psychol."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "309",
+                  "DOI": "10.1198/016214507000001373",
+                  "article-title": "Hierarchical false discovery rate controlling methodology",
+                  "volume": "103",
+                  "author": "Yekutieli",
+                  "year": "2008",
+                  "journal-title": "J. Am. Statist. Ass."
+                },
+                {
+                  "key": "2023031309555928500_",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "3771",
+                  "DOI": "10.1093/bioinformatics/bti604",
+                  "article-title": "Two-stage designs for experiments with a large number of hypotheses",
+                  "volume": "21",
+                  "author": "Zehetmayer",
+                  "year": "2005",
+                  "journal-title": "Bioinformatics"
+                }
+              ],
+              "container-title": [
+                "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+              ],
+              "language": "en",
+              "link": [
+                {
+                  "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.1467-9868.2010.00746.x",
+                  "content-type": "unspecified",
+                  "content-version": "vor",
+                  "intended-application": "text-mining"
+                },
+                {
+                  "URL": "https://academic.oup.com/jrsssb/article-pdf/72/4/405/49515776/jrsssb_72_4_405.pdf",
+                  "content-type": "application/pdf",
+                  "content-version": "vor",
+                  "intended-application": "syndication"
+                },
+                {
+                  "URL": "https://academic.oup.com/jrsssb/article-pdf/72/4/405/49515776/jrsssb_72_4_405.pdf",
+                  "content-type": "unspecified",
+                  "content-version": "vor",
+                  "intended-application": "similarity-checking"
+                }
+              ],
+              "deposited": {
+                "date-parts": [
+                  [
+                    2025,
+                    2,
+                    23
+                  ]
+                ],
+                "date-time": "2025-02-23T17:27:06Z",
+                "timestamp": 1740331626000
+              },
+              "score": 57.682915,
+              "resource": {
+                "primary": {
+                  "URL": "https://academic.oup.com/jrsssb/article/72/4/405/7076504"
+                }
+              },
+              "issued": {
+                "date-parts": [
+                  [
+                    2010,
+                    8,
+                    5
+                  ]
+                ]
+              },
+              "references-count": 55,
+              "journal-issue": {
+                "issue": "4",
+                "published-online": {
+                  "date-parts": [
+                    [
+                      2010,
+                      8,
+                      5
+                    ]
+                  ]
+                },
+                "published-print": {
+                  "date-parts": [
+                    [
+                      2010,
+                      9,
+                      1
+                    ]
+                  ]
+                }
+              },
+              "URL": "https://doi.org/10.1111/j.1467-9868.2010.00746.x",
+              "ISSN": [
+                "1369-7412",
+                "1467-9868"
+              ],
+              "issn-type": [
+                {
+                  "value": "1369-7412",
+                  "type": "print"
+                },
+                {
+                  "value": "1467-9868",
+                  "type": "electronic"
+                }
+              ],
+              "published-other": {
+                "date-parts": [
+                  [
+                    2010,
+                    9
+                  ]
+                ]
+              },
+              "published": {
+                "date-parts": [
+                  [
+                    2010,
+                    8,
+                    5
+                  ]
+                ]
+              }
+            },
+            {
+              "indexed": {
+                "date-parts": [
+                  [
+                    2026,
+                    11,
+                    27
+                  ]
+                ],
+                "date-time": "2026-11-27T21:50:38Z",
+                "timestamp": 1795816238221,
+                "version": "4.11.3"
+              },
+              "reference-count": 17,
+              "publisher": "Elsevier BV",
+              "issue": "2",
+              "license": [
+                {
+                  "start": {
+                    "date-parts": [
+                      [
+                        2002,
+                        6,
+                        1
+                      ]
+                    ],
+                    "date-time": "2002-06-01T00:00:00Z",
+                    "timestamp": 1022889600000
+                  },
+                  "content-version": "tdm",
+                  "delay-in-days": 0,
+                  "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+                }
+              ],
+              "content-domain": {
+                "domain": [],
+                "crossmark-restriction": false
+              },
+              "short-container-title": [
+                "Journal of Statistical Planning and Inference"
+              ],
+              "published-print": {
+                "date-parts": [
+                  [
+                    2002,
+                    6
+                  ]
+                ]
+              },
+              "DOI": "10.1016/s0378-3758(01)00252-x",
+              "type": "journal-article",
+              "created": {
+                "date-parts": [
+                  [
+                    2002,
+                    7,
+                    25
+                  ]
+                ],
+                "date-time": "2002-07-25T23:20:41Z",
+                "timestamp": 1027639241000
+              },
+              "page": "351-362",
+              "source": "Crossref",
+              "is-referenced-by-count": 46,
+              "title": [
+                "A modified Benjamini–Hochberg multiple comparisons procedure for controlling the false discovery rate"
+              ],
+              "prefix": "10.1016",
+              "volume": "104",
+              "author": [
+                {
+                  "given": "Koon Shing",
+                  "family": "Kwong",
+                  "sequence": "first",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                },
+                {
+                  "given": "Burt",
+                  "family": "Holland",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                },
+                {
+                  "given": "Siu Hung",
+                  "family": "Cheung",
+                  "sequence": "additional",
+                  "affiliation": [],
+                  "role": [
+                    {
+                      "vocabulary": "crossref",
+                      "role": "author"
+                    }
+                  ]
+                }
+              ],
+              "member": "78",
+              "reference": [
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB1",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "289",
+                  "DOI": "10.1111/j.2517-6161.1995.tb02031.x",
+                  "article-title": "Controlling the false discovery rate: a practical and powerful approach to multiple testing",
+                  "volume": "57",
+                  "author": "Benjamini",
+                  "year": "1995",
+                  "journal-title": "J. Roy. Statist. Soc. B"
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB2",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "60",
+                  "DOI": "10.3102/10769986025001060",
+                  "article-title": "On the adaptive control of the false discovery rate in multiple testing with independent statistics",
+                  "volume": "25",
+                  "author": "Benjamini",
+                  "year": "2000",
+                  "journal-title": "J. Educ. Behav. Statist."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB3",
+                  "unstructured": "Benjamini, Y., Hochberg, Y., Kling, Y., 1999. False discovery rate controlling procedures for pairwise comparisons, submitted for publication."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB4",
+                  "doi-asserted-by": "crossref",
+                  "unstructured": "Benjamini, Y., Yekutieli, D., 2001. The control of the false discovery rate in multiple testing under dependency. Ann. of Statist. 29, in press.",
+                  "DOI": "10.1214/aos/1013699998"
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB5",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "779",
+                  "DOI": "10.1002/(SICI)1098-2272(1997)14:6<779::AID-GEPI36>3.0.CO;2-L",
+                  "article-title": "False discoveries in genome scanning",
+                  "volume": "14",
+                  "author": "Drigalenko",
+                  "year": "1997",
+                  "journal-title": "Genet. Epidemiol."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB6",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "1096",
+                  "DOI": "10.2307/2281208",
+                  "article-title": "A multiple comparison procedure for comparing several treatments with a control",
+                  "volume": "50",
+                  "author": "Dunnett",
+                  "year": "1955",
+                  "journal-title": "J. Amer. Statist. Assoc."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB7",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "162",
+                  "DOI": "10.2307/2290465",
+                  "article-title": "A step-up multiple test procedure",
+                  "volume": "87",
+                  "author": "Dunnett",
+                  "year": "1992",
+                  "journal-title": "J. Amer. Statist. Assoc."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB8",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "217",
+                  "DOI": "10.2307/2533327",
+                  "article-title": "Step-up multiple testing of parameters with unequally correlated estimates",
+                  "volume": "51",
+                  "author": "Dunnett",
+                  "year": "1995",
+                  "journal-title": "Biometrics"
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB9",
+                  "unstructured": "Eaton, M.L., 1986. Lectures on Topics in Probability Inequalities. Center for Mathematical and Computational Sciences CWI Tract 35, Amsterdam."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB10",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "472",
+                  "DOI": "10.2307/2285843",
+                  "article-title": "Most stringent bounds on aggregated probabilities of partially specified dependent probabilities systems",
+                  "volume": "70",
+                  "author": "Kwerel",
+                  "year": "1975",
+                  "journal-title": "J. Amer. Statist. Assoc."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB11",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "165",
+                  "DOI": "10.1007/s001800100057",
+                  "article-title": "An algorithm for construction of multiple hypothesis testing",
+                  "volume": "16",
+                  "author": "Kwong",
+                  "year": "2001",
+                  "journal-title": "Comput. Statist."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB12",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "411",
+                  "DOI": "10.1016/S0167-7152(00)00076-6",
+                  "article-title": "Calculation of critical values for Dunnett and Tamhane's step-up multiple test procedure",
+                  "volume": "49",
+                  "author": "Kwong",
+                  "year": "2000",
+                  "journal-title": "Statist. Probab. Lett."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB13",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "1601",
+                  "DOI": "10.2307/2965431",
+                  "article-title": "The Simes method for multiple hypotheses testing with positively dependent test statistics",
+                  "volume": "92",
+                  "author": "Sarkar",
+                  "year": "1997",
+                  "journal-title": "J. Amer. Statist. Assoc."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB14",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "139",
+                  "DOI": "10.1016/S0378-3758(99)00145-7",
+                  "article-title": "Stepwise normal theory multiple test procedures controlling the false discovery rate",
+                  "volume": "84",
+                  "author": "Troendle",
+                  "year": "2000",
+                  "journal-title": "J. Statist. Plann. Inference"
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB15",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "679",
+                  "DOI": "10.1126/science.333584",
+                  "article-title": "Some thoughts on clinical trials, especially problems of multiplicity",
+                  "volume": "198",
+                  "author": "Tukey",
+                  "year": "1977",
+                  "journal-title": "Science"
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB16",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "42",
+                  "DOI": "10.3102/10769986024001042",
+                  "article-title": "Controlling error in multiple comparisons, with examples from state-to-state differences in educational achievement",
+                  "volume": "24",
+                  "author": "Williams",
+                  "year": "1999",
+                  "journal-title": "J. Educ. Behav. Statist."
+                },
+                {
+                  "key": "10.1016/S0378-3758(01)00252-X_BIB17",
+                  "doi-asserted-by": "crossref",
+                  "first-page": "171",
+                  "DOI": "10.1016/S0378-3758(99)00041-5",
+                  "article-title": "Resampling based false discovery rate controlling multiple test procedures for correlated test statistics",
+                  "volume": "82",
+                  "author": "Yekutieli",
+                  "year": "1999",
+                  "journal-title": "J. Statist. Plann. Inference"
+                }
+              ],
+              "container-title": [
+                "Journal of Statistical Planning and Inference"
+              ],
+              "language": "en",
+              "link": [
+                {
+                  "URL": "https://api.elsevier.com/content/article/PII:S037837580100252X?httpAccept=text/xml",
+                  "content-type": "text/xml",
+                  "content-version": "vor",
+                  "intended-application": "text-mining"
+                },
+                {
+                  "URL": "https://api.elsevier.com/content/article/PII:S037837580100252X?httpAccept=text/plain",
+                  "content-type": "text/plain",
+                  "content-version": "vor",
+                  "intended-application": "text-mining"
+                }
+              ],
+              "deposited": {
+                "date-parts": [
+                  [
+                    2024,
+                    12,
+                    6
+                  ]
+                ],
+                "date-time": "2024-12-06T15:22:21Z",
+                "timestamp": 1733498541000
+              },
+              "score": 57.4933,
+              "resource": {
+                "primary": {
+                  "URL": "https://linkinghub.elsevier.com/retrieve/pii/S037837580100252X"
+                }
+              },
+              "issued": {
+                "date-parts": [
+                  [
+                    2002,
+                    6
+                  ]
+                ]
+              },
+              "references-count": 17,
+              "journal-issue": {
+                "issue": "2",
+                "published-print": {
+                  "date-parts": [
+                    [
+                      2002,
+                      6
+                    ]
+                  ]
+                }
+              },
+              "alternative-id": [
+                "S037837580100252X"
+              ],
+              "URL": "https://doi.org/10.1016/s0378-3758(01)00252-x",
+              "ISSN": [
+                "0378-3758"
+              ],
+              "issn-type": [
+                {
+                  "value": "0378-3758",
+                  "type": "print"
+                }
+              ],
+              "published": {
+                "date-parts": [
+                  [
+                    2002,
+                    6
+                  ]
+                ]
+              }
+            }
+          ],
+          "items-per-page": 3,
+          "query": {
+            "start-index": 0,
+            "search-terms": null
+          }
+        }
+      },
+      "provenance": "live-recorded",
+      "recorded_at": "2026-12-02T09:40:20Z"
+    },
+    "GET https://api.openalex.org/works/https://doi.org/10.1038/171737a0": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "id": "https://openalex.org/W2126466006",
+        "doi": "https://doi.org/10.1038/171737a0",
+        "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+        "display_name": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+        "alternate_titles": [],
+        "publication_year": 1953,
+        "publication_date": "1953-04-25",
+        "publication_date_precision": "day",
+        "ids": {
+          "openalex": "https://openalex.org/W2126466006",
+          "doi": "https://doi.org/10.1038/171737a0",
+          "mag": "2126466006",
+          "pmid": "https://pubmed.ncbi.nlm.nih.gov/13054692"
+        },
+        "language": "en",
+        "primary_location": {
+          "id": "doi:10.1038/171737a0",
+          "doi": "https://doi.org/10.1038/171737a0",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1038/171737a0",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S137773608",
+            "display_name": "Nature",
+            "issn_l": "0028-0836",
+            "issn": [
+              "0028-0836",
+              "1476-4687"
+            ],
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": true,
+            "listed_in": [
+              "anvur-class-a",
+              "anvur-scientific",
+              "cwts-core",
+              "dongbi-a",
+              "doyens",
+              "erih-plus",
+              "jufo-3",
+              "ki-jl-3",
+              "medline",
+              "norway-2",
+              "poland-200",
+              "russia-white-list-1",
+              "vabb-shw"
+            ],
+            "host_organization": "https://openalex.org/P4310319908",
+            "host_organization_name": "Nature Portfolio",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319908",
+              "https://openalex.org/P4310319965"
+            ],
+            "host_organization_lineage_names": [
+              "Nature Portfolio",
+              "Springer Nature"
+            ],
+            "type": "journal"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Nature",
+          "raw_type": "journal-article"
+        },
+        "parent_works": [],
+        "lineage": [
+          "https://openalex.org/W2126466006"
+        ],
+        "child_works_count": 0,
+        "pull_notice_works": [],
+        "type": "article",
+        "is_traditional": true,
+        "indexed_in": [
+          "crossref",
+          "pubmed"
+        ],
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "authorships": [
+          {
+            "author_position": "first",
+            "author": {
+              "id": "https://openalex.org/A5101495056",
+              "display_name": "James Dewey Watson",
+              "type": null,
+              "orcid": "https://orcid.org/0009-0009-1659-3238",
+              "observed_orcids": [
+                "https://orcid.org/0009-0009-1659-3238"
+              ]
+            },
+            "acted_on_behalf_of": [],
+            "institutions": [
+              {
+                "id": "https://openalex.org/I90344618",
+                "display_name": "Medical Research Council",
+                "ror": "https://ror.org/03x94j517",
+                "country_code": "GB",
+                "type": "government",
+                "lineage": [
+                  "https://openalex.org/I4210087105",
+                  "https://openalex.org/I90344618"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "contributor_roles": [],
+            "raw_author_name": "J. D. WATSON",
+            "raw_affiliation_strings": [
+              "Medical Research Council Unit for the Study of the Molecular Structure of Biological Systems, Cavendish Laboratory, Cambridge. April 2. https://www.nature.com/nature",
+              "Medical Research Council Unit for the Study of the Molecular Structure of Biological Systems, Cavendish Laboratory, Cambridge. April 2"
+            ],
+            "raw_orcid": null,
+            "affiliations": [
+              {
+                "raw_affiliation_string": "Medical Research Council Unit for the Study of the Molecular Structure of Biological Systems, Cavendish Laboratory, Cambridge. April 2. https://www.nature.com/nature",
+                "institution_ids": [
+                  "https://openalex.org/I90344618"
+                ]
+              },
+              {
+                "raw_affiliation_string": "Medical Research Council Unit for the Study of the Molecular Structure of Biological Systems, Cavendish Laboratory, Cambridge. April 2",
+                "institution_ids": [
+                  "https://openalex.org/I90344618"
+                ]
+              }
+            ]
+          },
+          {
+            "author_position": "last",
+            "author": {
+              "id": "https://openalex.org/A5109884453",
+              "display_name": "Francis Harry Compton Crick",
+              "type": null,
+              "orcid": null,
+              "observed_orcids": []
+            },
+            "acted_on_behalf_of": [],
+            "institutions": [
+              {
+                "id": "https://openalex.org/I90344618",
+                "display_name": "Medical Research Council",
+                "ror": "https://ror.org/03x94j517",
+                "country_code": "GB",
+                "type": "government",
+                "lineage": [
+                  "https://openalex.org/I4210087105",
+                  "https://openalex.org/I90344618"
+                ]
+              }
+            ],
+            "countries": [
+              "GB"
+            ],
+            "is_corresponding": false,
+            "contributor_roles": [],
+            "raw_author_name": "F. H. C. CRICK",
+            "raw_affiliation_strings": [
+              "Medical Research Council Unit for the Study of the Molecular Structure of Biological Systems, Cavendish Laboratory, Cambridge. April 2. https://www.nature.com/nature",
+              "Medical Research Council Unit for the Study of the Molecular Structure of Biological Systems, Cavendish Laboratory, Cambridge. April 2"
+            ],
+            "raw_orcid": null,
+            "affiliations": [
+              {
+                "raw_affiliation_string": "Medical Research Council Unit for the Study of the Molecular Structure of Biological Systems, Cavendish Laboratory, Cambridge. April 2. https://www.nature.com/nature",
+                "institution_ids": [
+                  "https://openalex.org/I90344618"
+                ]
+              },
+              {
+                "raw_affiliation_string": "Medical Research Council Unit for the Study of the Molecular Structure of Biological Systems, Cavendish Laboratory, Cambridge. April 2",
+                "institution_ids": [
+                  "https://openalex.org/I90344618"
+                ]
+              }
+            ]
+          }
+        ],
+        "institutions": [],
+        "countries_distinct_count": 1,
+        "institutions_distinct_count": 1,
+        "corresponding_author_ids": [],
+        "corresponding_institution_ids": [
+          "https://openalex.org/I90344618"
+        ],
+        "apc_list": {
+          "value": 12690,
+          "currency": "USD",
+          "value_usd": 12690
+        },
+        "apc_paid": null,
+        "fwci": 37.977,
+        "has_fulltext": false,
+        "cited_by_count": 19020,
+        "reviewed_by_count": 0,
+        "citation_normalized_percentile": {
+          "value": 1.0,
+          "is_in_top_1_percent": true,
+          "is_in_top_10_percent": true
+        },
+        "cited_by_percentile_year": {
+          "min": 99,
+          "max": 100
+        },
+        "biblio": {
+          "volume": "171",
+          "issue": "4356",
+          "first_page": "737",
+          "last_page": "738"
+        },
+        "is_retracted": false,
+        "is_pulled": false,
+        "is_paratext": false,
+        "is_xpac": false,
+        "primary_topic": {
+          "id": "https://openalex.org/T10432",
+          "display_name": "DNA and Nucleic Acid Chemistry",
+          "score": 0.986299991607666,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1312",
+            "display_name": "Molecular Biology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/13",
+            "display_name": "Biochemistry, Genetics and Molecular Biology"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/1",
+            "display_name": "Life Sciences"
+          }
+        },
+        "topics": [
+          {
+            "id": "https://openalex.org/T10432",
+            "display_name": "DNA and Nucleic Acid Chemistry",
+            "score": 0.986299991607666,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1312",
+              "display_name": "Molecular Biology"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/13",
+              "display_name": "Biochemistry, Genetics and Molecular Biology"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/1",
+              "display_name": "Life Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T10778",
+            "display_name": "Philosophy of Biology and Scientific Explanation",
+            "score": 0.003000000026077032,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1207",
+              "display_name": "History and Philosophy of Science"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/12",
+              "display_name": "Arts and Humanities"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/2",
+              "display_name": "Social Sciences"
+            }
+          },
+          {
+            "id": "https://openalex.org/T11162",
+            "display_name": "Enzyme Structure and Function",
+            "score": 0.002300000051036477,
+            "subfield": {
+              "id": "https://openalex.org/subfields/1315",
+              "display_name": "Structural Biology"
+            },
+            "field": {
+              "id": "https://openalex.org/fields/13",
+              "display_name": "Biochemistry, Genetics and Molecular Biology"
+            },
+            "domain": {
+              "id": "https://openalex.org/domains/1",
+              "display_name": "Life Sciences"
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "https://openalex.org/keywords/dna-structure",
+            "display_name": "DNA structure",
+            "score": 0.7689999938011169
+          },
+          {
+            "id": "https://openalex.org/keywords/dna",
+            "display_name": "DNA",
+            "score": 0.9480000138282776
+          },
+          {
+            "id": "https://openalex.org/keywords/dna-double-helix",
+            "display_name": "DNA double helix",
+            "score": 0.8889999985694885
+          },
+          {
+            "id": "https://openalex.org/keywords/watson-crick-model",
+            "display_name": "Watson-Crick model",
+            "score": 0.8230000138282776
+          },
+          {
+            "id": "https://openalex.org/keywords/x-ray-crystallography",
+            "display_name": "X-ray crystallography",
+            "score": 0.8460000157356262
+          },
+          {
+            "id": "https://openalex.org/keywords/nucleic-acids",
+            "display_name": "nucleic acids",
+            "score": 0.5429999828338623
+          },
+          {
+            "id": "https://openalex.org/keywords/base-pairing",
+            "display_name": "base pairing",
+            "score": 0.5270000100135803
+          }
+        ],
+        "concepts": [
+          {
+            "id": "https://openalex.org/C24107716",
+            "wikidata": "https://www.wikidata.org/wiki/Q123619",
+            "display_name": "Nucleic acid",
+            "level": 2,
+            "score": 0.8255589008331299
+          },
+          {
+            "id": "https://openalex.org/C2777709666",
+            "wikidata": "https://www.wikidata.org/wiki/Q192454",
+            "display_name": "Deoxyribose",
+            "level": 3,
+            "score": 0.6185243725776672
+          },
+          {
+            "id": "https://openalex.org/C84403525",
+            "wikidata": "https://www.wikidata.org/wiki/Q1895685",
+            "display_name": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+            "level": 4,
+            "score": 0.613310694694519
+          },
+          {
+            "id": "https://openalex.org/C552990157",
+            "wikidata": "https://www.wikidata.org/wiki/Q7430",
+            "display_name": "DNA",
+            "level": 2,
+            "score": 0.5824432373046875
+          },
+          {
+            "id": "https://openalex.org/C185592680",
+            "wikidata": "https://www.wikidata.org/wiki/Q2329",
+            "display_name": "Chemistry",
+            "level": 0,
+            "score": 0.44922226667404175
+          },
+          {
+            "id": "https://openalex.org/C126142528",
+            "wikidata": "https://www.wikidata.org/wiki/Q3771876",
+            "display_name": "Nucleic acid structure",
+            "level": 4,
+            "score": 0.42966118454933167
+          },
+          {
+            "id": "https://openalex.org/C185581394",
+            "wikidata": "https://www.wikidata.org/wiki/Q145911",
+            "display_name": "Base pair",
+            "level": 3,
+            "score": 0.42597830295562744
+          },
+          {
+            "id": "https://openalex.org/C126348684",
+            "wikidata": "https://www.wikidata.org/wiki/Q3456979",
+            "display_name": "Polymer science",
+            "level": 1,
+            "score": 0.38485097885131836
+          },
+          {
+            "id": "https://openalex.org/C86803240",
+            "wikidata": "https://www.wikidata.org/wiki/Q420",
+            "display_name": "Biology",
+            "level": 0,
+            "score": 0.363591730594635
+          },
+          {
+            "id": "https://openalex.org/C55493867",
+            "wikidata": "https://www.wikidata.org/wiki/Q7094",
+            "display_name": "Biochemistry",
+            "level": 1,
+            "score": 0.2618155777454376
+          },
+          {
+            "id": "https://openalex.org/C67705224",
+            "wikidata": "https://www.wikidata.org/wiki/Q11053",
+            "display_name": "RNA",
+            "level": 3,
+            "score": 0.25529003143310547
+          },
+          {
+            "id": "https://openalex.org/C104317684",
+            "wikidata": "https://www.wikidata.org/wiki/Q7187",
+            "display_name": "Gene",
+            "level": 2,
+            "score": 0.0
+          }
+        ],
+        "mesh": [
+          {
+            "descriptor_ui": "D003855",
+            "descriptor_name": "Deoxyribose",
+            "qualifier_ui": null,
+            "qualifier_name": null,
+            "is_major_topic": true
+          },
+          {
+            "descriptor_ui": "D009696",
+            "descriptor_name": "Nucleic Acids",
+            "qualifier_ui": null,
+            "qualifier_name": null,
+            "is_major_topic": true
+          },
+          {
+            "descriptor_ui": "D015394",
+            "descriptor_name": "Molecular Structure",
+            "qualifier_ui": null,
+            "qualifier_name": null,
+            "is_major_topic": false
+          }
+        ],
+        "locations_count": 3,
+        "locations": [
+          {
+            "id": "doi:10.1038/171737a0",
+            "doi": "https://doi.org/10.1038/171737a0",
+            "is_oa": false,
+            "landing_page_url": "https://doi.org/10.1038/171737a0",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S137773608",
+              "display_name": "Nature",
+              "issn_l": "0028-0836",
+              "issn": [
+                "0028-0836",
+                "1476-4687"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": true,
+              "listed_in": [
+                "anvur-class-a",
+                "anvur-scientific",
+                "cwts-core",
+                "dongbi-a",
+                "doyens",
+                "erih-plus",
+                "jufo-3",
+                "ki-jl-3",
+                "medline",
+                "norway-2",
+                "poland-200",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310319908",
+              "host_organization_name": "Nature Portfolio",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310319908",
+                "https://openalex.org/P4310319965"
+              ],
+              "host_organization_lineage_names": [
+                "Nature Portfolio",
+                "Springer Nature"
+              ],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Nature",
+            "raw_type": "journal-article"
+          },
+          {
+            "id": "pmid:13054692",
+            "doi": null,
+            "is_oa": false,
+            "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/13054692",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S4306525036",
+              "display_name": "PubMed",
+              "issn_l": null,
+              "issn": null,
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "listed_in": [],
+              "host_organization": "https://openalex.org/I1299303238",
+              "host_organization_name": "National Institutes of Health",
+              "host_organization_lineage": [
+                "https://openalex.org/I1299303238"
+              ],
+              "host_organization_lineage_names": [],
+              "type": "repository"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Nature",
+            "raw_type": "Journal Article"
+          },
+          {
+            "id": "pmh:oai:repository.cshl.edu:36853",
+            "doi": null,
+            "is_oa": false,
+            "landing_page_url": "https://repository.cshl.edu/id/eprint/36853/",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S4306402288",
+              "display_name": "Cold Spring Harbor Laboratory Institutional Repository (Cold Spring Harbor Laboratory)",
+              "issn_l": null,
+              "issn": null,
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "listed_in": [],
+              "host_organization": "https://openalex.org/I2750212522",
+              "host_organization_name": "Cold Spring Harbor Laboratory",
+              "host_organization_lineage": [
+                "https://openalex.org/I2750212522"
+              ],
+              "host_organization_lineage_names": [],
+              "type": "repository"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "acceptedVersion",
+            "is_accepted": true,
+            "is_published": false,
+            "raw_source_name": null,
+            "raw_type": "Paper"
+          }
+        ],
+        "best_oa_location": null,
+        "sustainable_development_goals": [],
+        "study_designs": [],
+        "awards": [],
+        "funders": [],
+        "has_content": {
+          "grobid_xml": false,
+          "pdf": false
+        },
+        "content_urls": null,
+        "referenced_works_count": 6,
+        "referenced_works": [
+          "https://openalex.org/W1984602737",
+          "https://openalex.org/W2036343636",
+          "https://openalex.org/W2040025357",
+          "https://openalex.org/W2091824841",
+          "https://openalex.org/W2136166906",
+          "https://openalex.org/W2413883414"
+        ],
+        "related_works": [
+          "https://openalex.org/W1563994195",
+          "https://openalex.org/W1547976002",
+          "https://openalex.org/W2984859686",
+          "https://openalex.org/W107548568",
+          "https://openalex.org/W7211868383",
+          "https://openalex.org/W3086812196",
+          "https://openalex.org/W141757814",
+          "https://openalex.org/W1988683870",
+          "https://openalex.org/W4239055249",
+          "https://openalex.org/W184536659"
+        ],
+        "abstract_inverted_index": null,
+        "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2126466006",
+        "counts_by_year": [
+          {
+            "year": 2026,
+            "cited_by_count": 692
+          },
+          {
+            "year": 2025,
+            "cited_by_count": 748
+          },
+          {
+            "year": 2024,
+            "cited_by_count": 823
+          },
+          {
+            "year": 2023,
+            "cited_by_count": 817
+          },
+          {
+            "year": 2022,
+            "cited_by_count": 756
+          },
+          {
+            "year": 2021,
+            "cited_by_count": 851
+          },
+          {
+            "year": 2020,
+            "cited_by_count": 819
+          },
+          {
+            "year": 2019,
+            "cited_by_count": 794
+          },
+          {
+            "year": 2018,
+            "cited_by_count": 787
+          },
+          {
+            "year": 2017,
+            "cited_by_count": 796
+          },
+          {
+            "year": 2016,
+            "cited_by_count": 869
+          },
+          {
+            "year": 2015,
+            "cited_by_count": 797
+          },
+          {
+            "year": 2014,
+            "cited_by_count": 779
+          },
+          {
+            "year": 2013,
+            "cited_by_count": 798
+          },
+          {
+            "year": 2012,
+            "cited_by_count": 675
+          }
+        ],
+        "updated_date": "2026-12-01T09:48:08.866793",
+        "created_date": "2016-06-24T00:00:00"
+      },
+      "provenance": "live-recorded",
+      "recorded_at": "2026-12-02T09:40:21Z"
+    },
+    "GET https://api.openalex.org/works/https://doi.org/10.9999/snifftest.nonexistent.0001": {
+      "status": 404,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "error": "Not Found",
+        "message": "Work https://doi.org/10.9999/snifftest.nonexistent.0001 not found"
+      },
+      "provenance": "live-recorded",
+      "recorded_at": "2026-12-02T09:40:16Z"
+    },
+    "HEAD https://doi.org/10.9999/snifftest.nonexistent.0001": {
+      "status": 404,
+      "headers": {
+        "content-type": "text/html;charset=utf-8"
+      },
+      "body": "",
+      "provenance": "live-recorded",
+      "recorded_at": "2026-12-02T09:40:17Z"
+    }
+  }
+}

@@ -7,6 +7,11 @@ from pathlib import Path
 
 from snifftest.cli import main as cli_main
 from snifftest.pc import CARGO_TOML, LAKEFILE_TOML, LEAN_TOOLCHAIN, STARTER_RUST
+from snifftest.pc.tool import check_toolchains
+
+# Without lake/cargo (e.g. the Python-only CI jobs) the pc stage can only lint, so it FLAGs.
+HAVE_TOOLCHAINS = all(check_toolchains().values())
+PC_OK = "PASS" if HAVE_TOOLCHAINS else "FLAG"
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 EXAMPLE_DIR = REPO_ROOT / "examples" / "01_synthetic__adaptive_margin_scoring"
@@ -72,10 +77,11 @@ def test_sniff_example_reports_all_planted_defects_and_stinks(capsys, tmp_path):
     assert payload["stages"][1]["status"] == "FAIL"
     assert payload["stages"][1]["fail"] == 3
     assert payload["stages"][2]["status"] == "FLAG"
-    assert payload["stages"][3]["status"] == "PASS"
-    assert payload["stages"][3]["details"]["triage_verdict"] == "known_subsumed"
-    assert payload["stages"][3]["details"]["lean_theorems"] == 8
-    assert payload["stages"][3]["details"]["rust_tests"] == 4
+    assert payload["stages"][3]["status"] == PC_OK
+    if HAVE_TOOLCHAINS:
+        assert payload["stages"][3]["details"]["triage_verdict"] == "known_subsumed"
+        assert payload["stages"][3]["details"]["lean_theorems"] == 8
+        assert payload["stages"][3]["details"]["rust_tests"] == 4
 
 
 def test_sniff_quiet_and_json_suppress_it_stinks(capsys):
@@ -123,7 +129,7 @@ def test_sniff_default_offline_skips_network_stages(capsys):
     assert parsed["stages"][1]["status"] == "FAIL"
     assert parsed["stages"][2]["status"] == "SKIPPED"
     assert "offline" in parsed["stages"][2]["summary"]
-    assert parsed["stages"][3]["status"] == "PASS"
+    assert parsed["stages"][3]["status"] == PC_OK
 
 
 def test_sniff_clean_synthetic_variant_passes_without_stink(tmp_path, capsys):
@@ -198,7 +204,7 @@ def test_sniff_clean_synthetic_variant_passes_without_stink(tmp_path, capsys):
     assert "It stinks!" not in out
     assert "| 1. refs | Reference & retraction check | **PASS** |" in out
     assert "| 2. stats | Text + table + column forensics | **PASS** |" in out
-    assert "| 4. pc | Lean 4 / Rust construction | **PASS** |" in out
+    assert f"| 4. pc | Lean 4 / Rust construction | **{PC_OK}** |" in out
 
 
 def test_sniff_dead_end_verdict_triggers_fail_and_stinks(tmp_path, capsys):
